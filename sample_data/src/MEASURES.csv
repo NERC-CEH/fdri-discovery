@@ -19,6 +19,7 @@ COND_10-INST-US_CM-1-PT30M-PT30M,,SOIL_COND_10CM,US_CM-1,NONE,INST,PT30M,PT30M,I
 COND_10-MEAN_PREC-DSM-1-PT10M-PT10M,,SOIL_COND_10CM,DSM-1,MEAN,PREC,PT10M,PT10M,Mean soil electrical conductivity at 10 cm depth over the preceding 10 minutes in dS/m,0,
 COND_10-MEAN_PREC-DSM-1-PT15M-PT15M,,SOIL_COND_10CM,DSM-1,MEAN,PREC,PT15M,PT15M,Mean soil electrical conductivity at 10 cm depth over the preceding 15 minutes in dS/m,0,
 COND_10-MEAN_PREC-DSM-1-PT30M-PT30M,,SOIL_COND_10CM,DSM-1,MEAN,PREC,PT30M,PT30M,Mean soil electrical conductivity at 10 cm depth over the preceding 30 minutes in dS/m,0,
+COND_10-MEAN_PREC-US_CM-1-PT5M-PT1M,,SOIL_COND_10CM,US_CM-1,MEAN,PREC,PT5M,PT1M,Mean soil electrical conductivity at 10 cm depth over the preceding minute in µS/cm,0,
 COND_10-MEAN_PREC-US_CM-1-PT10M-PT10M,,SOIL_COND_10CM,US_CM-1,MEAN,PREC,PT10M,PT10M,Mean soil electrical conductivity at 10 cm depth over the preceding 10 minutes in µS/cm,0,
 COND_10-MEAN_PREC-US_CM-1-PT15M-PT15M,,SOIL_COND_10CM,US_CM-1,MEAN,PREC,PT15M,PT15M,Mean soil electrical conductivity at 10 cm depth over the preceding 15 minutes in µS/cm,0,
 COND_10-MEAN_PREC-US_CM-1-PT30M-PT30M,,SOIL_COND_10CM,US_CM-1,MEAN,PREC,PT30M,PT30M,Mean soil electrical conductivity at 10 cm depth over the preceding 30 minutes in µS/cm,0,
@@ -36,6 +37,7 @@ COND_20-INST-US_CM-1-PT30M-PT30M,,SOIL_COND_20CM,US_CM-1,NONE,INST,PT30M,PT30M,I
 COND_20-MEAN_PREC-DSM-1-PT10M-PT10M,,SOIL_COND_20CM,DSM-1,MEAN,PREC,PT10M,PT10M,Mean soil electrical conductivity at 20 cm depth over the preceding 10 minutes in dS/m,0,
 COND_20-MEAN_PREC-DSM-1-PT15M-PT15M,,SOIL_COND_20CM,DSM-1,MEAN,PREC,PT15M,PT15M,Mean soil electrical conductivity at 20 cm depth over the preceding 15 minutes in dS/m,0,
 COND_20-MEAN_PREC-DSM-1-PT30M-PT30M,,SOIL_COND_20CM,DSM-1,MEAN,PREC,PT30M,PT30M,Mean soil electrical conductivity at 20 cm depth over the preceding 30 minutes in dS/m,0,
+COND_20-MEAN_PREC-US_CM-1-PT5M-PT1M,,SOIL_COND_20CM,US_CM-1,MEAN,PREC,PT5M,PT1M,Mean soil electrical conductivity at 20 cm depth over the preceding minute in µS/cm,0,
 COND_20-MEAN_PREC-US_CM-1-PT10M-PT10M,,SOIL_COND_20CM,US_CM-1,MEAN,PREC,PT10M,PT10M,Mean soil electrical conductivity at 20 cm depth over the preceding 10 minutes in µS/cm,0,
 COND_20-MEAN_PREC-US_CM-1-PT15M-PT15M,,SOIL_COND_20CM,US_CM-1,MEAN,PREC,PT15M,PT15M,Mean soil electrical conductivity at 20 cm depth over the preceding 15 minutes in µS/cm,0,
 COND_20-MEAN_PREC-US_CM-1-PT30M-PT30M,,SOIL_COND_20CM,US_CM-1,MEAN,PREC,PT30M,PT30M,Mean soil electrical conductivity at 20 cm depth over the preceding 30 minutes in µS/cm,0,
@@ -87,6 +89,7 @@ COND_50-INST-US_CM-1-PT30M-PT30M,,SOIL_COND_50CM,US_CM-1,NONE,INST,PT30M,PT30M,I
 COND_50-MEAN_PREC-DSM-1-PT10M-PT10M,,SOIL_COND_50CM,DSM-1,MEAN,PREC,PT10M,PT10M,Mean soil electrical conductivity at 50 cm depth over the preceding 10 minutes in dS/m,0,
 COND_50-MEAN_PREC-DSM-1-PT15M-PT15M,,SOIL_COND_50CM,DSM-1,MEAN,PREC,PT15M,PT15M,Mean soil electrical conductivity at 50 cm depth over the preceding 15 minutes in dS/m,0,
 COND_50-MEAN_PREC-DSM-1-PT30M-PT30M,,SOIL_COND_50CM,DSM-1,MEAN,PREC,PT30M,PT30M,Mean soil electrical conductivity at 50 cm depth over the preceding 30 minutes in dS/m,0,
+COND_50-MEAN_PREC-US_CM-1-PT5M-PT1M,,SOIL_COND_50CM,US_CM-1,MEAN,PREC,PT5M,PT1M,Mean soil electrical conductivity at 50 cm depth over the preceding minute in µS/cm,0,
 COND_50-MEAN_PREC-US_CM-1-PT10M-PT10M,,SOIL_COND_50CM,US_CM-1,MEAN,PREC,PT10M,PT10M,Mean soil electrical conductivity at 50 cm depth over the preceding 10 minutes in µS/cm,0,
 COND_50-MEAN_PREC-US_CM-1-PT15M-PT15M,,SOIL_COND_50CM,US_CM-1,MEAN,PREC,PT15M,PT15M,Mean soil electrical conductivity at 50 cm depth over the preceding 15 minutes in µS/cm,0,
 COND_50-MEAN_PREC-US_CM-1-PT30M-PT30M,,SOIL_COND_50CM,US_CM-1,MEAN,PREC,PT30M,PT30M,Mean soil electrical conductivity at 50 cm depth over the preceding 30 minutes in µS/cm,0,
@@ -199,6 +202,7 @@ PE-TOTAL_PREC-MM-PT30M-PT30M,,PE,MM,TOTAL,PREC,PT30M,PT30M,Total potential evapo
 PE-TOTAL_PROC-MM-P1D-P1D,,PE,MM,TOTAL,PROC,P1D,P1D,Total potential evaporation over the proceeding day in millimetres,0,
 PERM_10-INST-UNITLESS-PT15M-PT15M,,SOIL_PERM_10CM,UNITLESS,NONE,INST,PT15M,PT15M,Instantaneous electrical permittivity at 10 cm depth,,
 PERM_10-INST-UNITLESS-PT30M-PT30M,,SOIL_PERM_10CM,UNITLESS,NONE,INST,PT30M,PT30M,Instantaneous electrical permittivity at 10 cm depth,,
+PERM_10-MEAN_PREC-UNITLESS-PT5M-PT1M,,SOIL_PERM_10CM,UNITLESS,MEAN,PREC,PT5M,PT1M,Mean electrical permittivity at 10 cm depth over the preceding minute,,
 PERM_10-MEAN_PREC-UNITLESS-PT10M-PT10M,,SOIL_PERM_10CM,UNITLESS,MEAN,PREC,PT10M,PT10M,Mean electrical permittivity at 10 cm depth over the preceding 10 minutes,,
 PERM_10-MEAN_PREC-UNITLESS-PT15M-PT15M,,SOIL_PERM_10CM,UNITLESS,MEAN,PREC,PT15M,PT15M,Mean electrical permittivity at 10 cm depth over the preceding 15 minutes,,
 PERM_10-MEAN_PREC-UNITLESS-PT30M-PT30M,,SOIL_PERM_10CM,UNITLESS,MEAN,PREC,PT30M,PT30M,Mean electrical permittivity at 10 cm depth over the preceding 30 minutes,,
@@ -207,6 +211,7 @@ PERM_15-INST-UNITLESS-PT15M-PT15M,,SOIL_PERM_15CM,UNITLESS,NONE,INST,PT15M,PT15M
 PERM_15-INST-UNITLESS-PT30M-PT30M,,SOIL_PERM_15CM,UNITLESS,NONE,INST,PT30M,PT30M,Instantaneous electrical permittivity at 15 cm depth,,
 PERM_15-MEAN_PROC-UNITLESS-P1D-P1D,,SOIL_PERM_15CM,UNITLESS,MEAN,PROC,P1D,P1D,Mean electrical permittivity at 15 cm depth over proceeding day,,
 PERM_20-INST-UNITLESS-PT30M-PT30M,,SOIL_PERM_20CM,UNITLESS,NONE,INST,PT30M,PT30M,Instantaneous relative permittivity at 20 cm depth,,
+PERM_20-MEAN_PREC-UNITLESS-PT5M-PT1M,,SOIL_PERM_20CM,UNITLESS,MEAN,PREC,PT5M,PT1M,Mean electrical permittivity at 20 cm depth over the preceding minute,,
 PERM_20-MEAN_PREC-UNITLESS-PT10M-PT10M,,SOIL_PERM_20CM,UNITLESS,MEAN,PREC,PT10M,PT10M,Mean electrical permittivity at 20 cm depth over the preceding 10 minutes,,
 PERM_20-MEAN_PREC-UNITLESS-PT15M-PT15M,,SOIL_PERM_20CM,UNITLESS,MEAN,PREC,PT15M,PT15M,Mean electrical permittivity at 20 cm depth over the preceding 15 minutes,,
 PERM_20-MEAN_PREC-UNITLESS-PT30M-PT30M,,SOIL_PERM_20CM,UNITLESS,MEAN,PREC,PT30M,PT30M,Mean electrical permittivity at 20 cm depth over the preceding 30 minutes,,
@@ -232,12 +237,14 @@ PERM_5-MEAN_PREC-UNITLESS-PT30M-PT30M,,SOIL_PERM_5CM,UNITLESS,MEAN,PREC,PT30M,PT
 PERM_5-MEAN_PROC-UNITLESS-P1D-P1D,,SOIL_PERM_5CM,UNITLESS,MEAN,PROC,P1D,P1D,Mean electrical permittivity at 5 cm depth over proceeding day,,
 PERM_50-INST-UNITLESS-PT15M-PT15M,,SOIL_PERM_50CM,UNITLESS,NONE,INST,PT15M,PT15M,Instantaneous electrical permittivity at 50 cm depth,,
 PERM_50-INST-UNITLESS-PT30M-PT30M,,SOIL_PERM_50CM,UNITLESS,NONE,INST,PT30M,PT30M,Instantaneous electrical permittivity at 50 cm depth,,
+PERM_50-MEAN_PREC-UNITLESS-PT5M-PT1M,,SOIL_PERM_50CM,UNITLESS,MEAN,PREC,PT5M,PT1M,Mean electrical permittivity at 50 cm depth over the preceding minute,,
 PERM_50-MEAN_PREC-UNITLESS-PT10M-PT10M,,SOIL_PERM_50CM,UNITLESS,MEAN,PREC,PT10M,PT10M,Mean electrical permittivity at 50 cm depth over the preceding 10 minutes,,
 PERM_50-MEAN_PREC-UNITLESS-PT15M-PT15M,,SOIL_PERM_50CM,UNITLESS,MEAN,PREC,PT15M,PT15M,Mean electrical permittivity at 50 cm depth over the preceding 15 minutes,,
 PERM_50-MEAN_PREC-UNITLESS-PT30M-PT30M,,SOIL_PERM_50CM,UNITLESS,MEAN,PREC,PT30M,PT30M,Mean electrical permittivity at 50 cm depth over the preceding 30 minutes,,
 PERM_50-MEAN_PROC-UNITLESS-P1D-P1D,,SOIL_PERM_50CM,UNITLESS,MEAN,PROC,P1D,P1D,Mean electrical permittivity at 50 cm depth over proceeding day,,
 PORE_WATER_COND_10-INST-US_CM-1-PT15M-PT15M,,PORE_WATER_COND_10CM,US_CM-1,NONE,INST,PT15M,PT15M,Instantaneous pore water electrical conductivity at 10 cm depth in µS/cm,0,
 PORE_WATER_COND_10-INST-US_CM-1-PT30M-PT30M,,PORE_WATER_COND_10CM,US_CM-1,NONE,INST,PT30M,PT30M,Instantaneous pore water electrical conductivity at 10 cm depth in µS/cm,0,
+PORE_WATER_COND_10-MEAN_PREC-US_CM-1-PT5M-PT1M,,PORE_WATER_COND_10CM,US_CM-1,MEAN,PREC,PT5M,PT1M,Mean pore water electrical conductivity at 10 cm depth over the preceding minute in µS/cm,0,
 PORE_WATER_COND_10-MEAN_PREC-US_CM-1-PT10M-PT10M,,PORE_WATER_COND_10CM,US_CM-1,MEAN,PREC,PT10M,PT10M,Mean pore water electrical conductivity at 10 cm depth over the preceding 10 minutes in µS/cm,0,
 PORE_WATER_COND_10-MEAN_PREC-US_CM-1-PT15M-PT15M,,PORE_WATER_COND_10CM,US_CM-1,MEAN,PREC,PT15M,PT15M,Mean pore water electrical conductivity at 10 cm depth over the preceding 15 minutes in µS/cm,0,
 PORE_WATER_COND_10-MEAN_PREC-US_CM-1-PT30M-PT30M,,PORE_WATER_COND_10CM,US_CM-1,MEAN,PREC,PT30M,PT30M,Mean pore water electrical conductivity at 10 cm depth over the preceding 30 minutes in µS/cm,0,
@@ -246,6 +253,7 @@ PORE_WATER_COND_15-INST-US_CM-1-PT15M-PT15M,,PORE_WATER_COND_15CM,US_CM-1,NONE,I
 PORE_WATER_COND_15-INST-US_CM-1-PT30M-PT30M,,PORE_WATER_COND_15CM,US_CM-1,NONE,INST,PT30M,PT30M,Instantaneous pore water electrical conductivity at 15 cm depth in µS/cm,0,
 PORE_WATER_COND_15-MEAN_PREC-US_CM-1-PT15M-PT15M,,PORE_WATER_COND_15CM,US_CM-1,MEAN,PREC,PT15M,PT15M,Mean pore water electrical conductivity at 15 cm depth over the preceding 15 minutes in µS/cm,0,
 PORE_WATER_COND_20-INST-US_CM-1-PT30M-PT30M,,PORE_WATER_COND_20CM,US_CM-1,NONE,INST,PT30M,PT30M,Instantaneous pore water electrical conductivity at 20 cm depth in µS/cm,0,
+PORE_WATER_COND_20-MEAN_PREC-US_CM-1-PT5M-PT1M,,PORE_WATER_COND_20CM,US_CM-1,MEAN,PREC,PT5M,PT1M,Mean pore water electrical conductivity at 20 cm depth over the preceding minute in µS/cm,0,
 PORE_WATER_COND_20-MEAN_PREC-US_CM-1-PT10M-PT10M,,PORE_WATER_COND_20CM,US_CM-1,MEAN,PREC,PT10M,PT10M,Mean pore water electrical conductivity at 20 cm depth over the preceding 10 minutes in µS/cm,0,
 PORE_WATER_COND_20-MEAN_PREC-US_CM-1-PT15M-PT15M,,PORE_WATER_COND_20CM,US_CM-1,MEAN,PREC,PT15M,PT15M,Mean pore water electrical conductivity at 20 cm depth over the preceding 15 minutes in µS/cm,0,
 PORE_WATER_COND_20-MEAN_PREC-US_CM-1-PT30M-PT30M,,PORE_WATER_COND_20CM,US_CM-1,MEAN,PREC,PT30M,PT30M,Mean pore water electrical conductivity at 20 cm depth over the preceding 30 minutes in µS/cm,0,
@@ -271,6 +279,7 @@ PORE_WATER_COND_5-MEAN_PREC-US_CM-1-PT30M-PT30M,,PORE_WATER_COND_5CM,US_CM-1,MEA
 PORE_WATER_COND_5-MEAN_PROC-US_CM-1-P1D-P1D,,PORE_WATER_COND_5CM,US_CM-1,MEAN,PROC,P1D,P1D,Mean pore water electrical conductivity at 5 cm depth over proceeding day in µS/cm,0,
 PORE_WATER_COND_50-INST-US_CM-1-PT15M-PT15M,,PORE_WATER_COND_50CM,US_CM-1,NONE,INST,PT15M,PT15M,Instantaneous pore water electrical conductivity at 50 cm depth in µS/cm,0,
 PORE_WATER_COND_50-INST-US_CM-1-PT30M-PT30M,,PORE_WATER_COND_50CM,US_CM-1,NONE,INST,PT30M,PT30M,Instantaneous pore water electrical conductivity at 50 cm depth in µS/cm,0,
+PORE_WATER_COND_50-MEAN_PREC-US_CM-1-PT5M-PT1M,,PORE_WATER_COND_50CM,US_CM-1,MEAN,PREC,PT5M,PT1M,Mean pore water electrical conductivity at 50 cm depth over the preceding minute in µS/cm,0,
 PORE_WATER_COND_50-MEAN_PREC-US_CM-1-PT10M-PT10M,,PORE_WATER_COND_50CM,US_CM-1,MEAN,PREC,PT10M,PT10M,Mean pore water electrical conductivity at 50 cm depth over the preceding 10 minutes in µS/cm,0,
 PORE_WATER_COND_50-MEAN_PREC-US_CM-1-PT15M-PT15M,,PORE_WATER_COND_50CM,US_CM-1,MEAN,PREC,PT15M,PT15M,Mean pore water electrical conductivity at 50 cm depth over the preceding 15 minutes in µS/cm,0,
 PORE_WATER_COND_50-MEAN_PREC-US_CM-1-PT30M-PT30M,,PORE_WATER_COND_50CM,US_CM-1,MEAN,PREC,PT30M,PT30M,Mean pore water electrical conductivity at 50 cm depth over the preceding 30 minutes in µS/cm,0,
@@ -387,6 +396,7 @@ TEMP_SENSOR-STDDEV_PREC-DEGC-PT30M-PT30M,,TEMP_SENSOR,DEGC,STDDEV,PREC,PT30M,PT3
 TEMP_SOIL_10-INST-DEGC-PT10M-PT10M,,TEMP_SOIL_10CM,DEGC,NONE,INST,PT10M,PT10M,Instantaneous soil temperature at 10 cm depth in degrees Celsius,,
 TEMP_SOIL_10-INST-DEGC-PT15M-PT15M,,TEMP_SOIL_10CM,DEGC,NONE,INST,PT15M,PT15M,Instantaneous soil temperature at 10 cm depth in degrees Celsius,,
 TEMP_SOIL_10-INST-DEGC-PT30M-PT30M,,TEMP_SOIL_10CM,DEGC,NONE,INST,PT30M,PT30M,Instantaneous soil temperature at 10 cm depth in degrees Celsius,,
+TEMP_SOIL_10-MEAN_PREC-DEGC-PT5M-PT1M,,TEMP_SOIL_10CM,DEGC,MEAN,PREC,PT5M,PT1M,Mean soil temperature at 10 cm depth over the preceding minute in degrees Celsius,,
 TEMP_SOIL_10-MEAN_PREC-DEGC-PT10M-PT10M,,TEMP_SOIL_10CM,DEGC,MEAN,PREC,PT10M,PT10M,Mean soil temperature at 10 cm depth over the preceding 10 minutes in degrees Celsius,,
 TEMP_SOIL_10-MEAN_PREC-DEGC-PT15M-PT15M,,TEMP_SOIL_10CM,DEGC,MEAN,PREC,PT15M,PT15M,Mean soil temperature at 10 cm depth over the preceding 15 minutes in degrees Celsius,,
 TEMP_SOIL_10-MEAN_PREC-DEGC-PT30M-PT30M,,TEMP_SOIL_10CM,DEGC,MEAN,PREC,PT30M,PT30M,Mean soil temperature at 10 cm depth over the preceding 30 minutes in degrees Celsius,,
@@ -399,6 +409,7 @@ TEMP_SOIL_2-MEAN_PREC-DEGC-PT30M-PT30M,,TEMP_SOIL_2CM,DEGC,MEAN,PREC,PT30M,PT30M
 TEMP_SOIL_2-MEAN_PROC-DEGC-P1D-P1D,,TEMP_SOIL_2CM,DEGC,MEAN,PROC,P1D,P1D,Mean soil temperature at 2 cm depth over the proceeding day in degrees Celsius,,
 TEMP_SOIL_20-INST-DEGC-PT10M-PT10M,,TEMP_SOIL_20CM,DEGC,NONE,INST,PT10M,PT10M,Instantaneous soil temperature at 20 cm depth,,
 TEMP_SOIL_20-INST-DEGC-PT30M-PT30M,,TEMP_SOIL_20CM,DEGC,NONE,INST,PT30M,PT30M,Instantaneous soil temperature at 20 cm depth in degrees Celsius,,
+TEMP_SOIL_20-MEAN_PREC-DEGC-PT5M-PT1M,,TEMP_SOIL_20CM,DEGC,MEAN,PREC,PT5M,PT1M,Mean soil temperature at 20 cm depth over the preceding minute in degrees Celsius,,
 TEMP_SOIL_20-MEAN_PREC-DEGC-PT10M-PT10M,,TEMP_SOIL_20CM,DEGC,MEAN,PREC,PT10M,PT10M,Mean soil temperature at 20 cm depth over the preceding 10 minutes in degrees Celsius,,
 TEMP_SOIL_20-MEAN_PREC-DEGC-PT15M-PT15M,,TEMP_SOIL_20CM,DEGC,MEAN,PREC,PT15M,PT15M,Mean soil temperature at 20 cm depth over the preceding 15 minutes in degrees Celsius,,
 TEMP_SOIL_20-MEAN_PREC-DEGC-PT30M-PT30M,,TEMP_SOIL_20CM,DEGC,MEAN,PREC,PT30M,PT30M,Mean soil temperature at 20 cm depth over the preceding 30 minutes in degrees Celsius,,
@@ -428,6 +439,7 @@ TEMP_SOIL_5-MEAN_PROC-DEGC-P1D-P1D,,TEMP_SOIL_5CM,DEGC,MEAN,PROC,P1D,P1D,Mean so
 TEMP_SOIL_50-INST-DEGC-PT10M-PT10M,,TEMP_SOIL_50CM,DEGC,NONE,INST,PT10M,PT10M,Instantaneous soil temperature at 50 cm depth,,
 TEMP_SOIL_50-INST-DEGC-PT15M-PT15M,,TEMP_SOIL_50CM,DEGC,NONE,INST,PT15M,PT15M,Instantaneous soil temperature at 50 cm depth,,
 TEMP_SOIL_50-INST-DEGC-PT30M-PT30M,,TEMP_SOIL_50CM,DEGC,NONE,INST,PT30M,PT30M,Instantaneous soil temperature at 50 cm depth in degrees Celsius,,
+TEMP_SOIL_50-MEAN_PREC-DEGC-PT5M-PT1M,,TEMP_SOIL_50CM,DEGC,MEAN,PREC,PT5M,PT1M,Mean soil temperature at 50 cm depth over the preceding minute in degrees Celsius,,
 TEMP_SOIL_50-MEAN_PREC-DEGC-PT10M-PT10M,,TEMP_SOIL_50CM,DEGC,MEAN,PREC,PT10M,PT10M,Mean soil temperature at 50 cm depth over the preceding 10 minutes in degrees Celsius,,
 TEMP_SOIL_50-MEAN_PREC-DEGC-PT15M-PT15M,,TEMP_SOIL_50CM,DEGC,MEAN,PREC,PT15M,PT15M,Mean soil temperature at 50 cm depth over the preceding 15 minutes in degrees Celsius,,
 TEMP_SOIL_50-MEAN_PREC-DEGC-PT30M-PT30M,,TEMP_SOIL_50CM,DEGC,MEAN,PREC,PT30M,PT30M,Mean soil temperature at 50 cm depth over the preceding 30 minutes in degrees Celsius,,
@@ -464,6 +476,7 @@ VOLTAGE_BATT-INST-V-PT1M-PT1M,,VOLTAGE_BATT,V,NONE,INST,PT1M,PT1M,Instantaneous 
 VOLTAGE_BATT-MEAN_PREC-V-PT15M-PT15M,,VOLTAGE_BATT,V,MEAN,PREC,PT15M,PT15M,Mean battery voltage over the preceding 15 minutes in volts,0,
 VOLTAGE_BATT-MEAN_PREC-V-PT1H-PT1H,,VOLTAGE_BATT,V,MEAN,PREC,PT1H,PT1H,Mean battery voltage over the preceding hour in volts,0,
 VOLTAGE_BATT-MEAN_PREC-V-PT1M-PT1M,,VOLTAGE_BATT,V,MEAN,PREC,PT1M,PT1M,Mean battery voltage over the preceding minute in volts,0,
+VOLTAGE_BATT-MEAN_PREC-V-PT5M-PT1M,,VOLTAGE_BATT,V,MEAN,PREC,PT5M,PT1M,Mean battery voltage over the preceding minute in volts,0,
 VOLTAGE_BATT-MEAN_PREC-V-PT30M-PT30M,,VOLTAGE_BATT,V,MEAN,PREC,PT30M,PT30M,Mean battery voltage over the preceding 30 minutes in volts,0,
 VOLTAGE_RATIO-INST-UNITLESS-PT15M-PT15M,,VOLTAGE_RATIO,UNITLESS,NONE,INST,PT15M,PT15M,Instantaneous voltage ratio (unitless),0,1
 VOLTAGE_RATIO-MEAN_PREC-UNITLESS-PT15M-PT15M,,VOLTAGE_RATIO,UNITLESS,MEAN,PREC,PT15M,PT15M,Mean voltage ratio over the preceding 15 minutes (unitless),0,1
@@ -481,6 +494,7 @@ VWC_SOIL_10-INST-PCT-PT10M-PT10M,,VWC_SOIL_10CM,PCT,NONE,INST,PT10M,PT10M,Instan
 VWC_SOIL_10-INST-PCT-PT30M-PT30M,,VWC_SOIL_10CM,PCT,NONE,INST,PT30M,PT30M,Instantaneous soil volumetric water content at 10 cm depth in percent,0,100
 VWC_SOIL_10-MEAN_PREC-M3-PER-M3-PT15M-PT15M,,VWC_SOIL_10CM,M3-PER-M3,MEAN,PREC,PT15M,PT15M,Mean soil volumetric water content at 10 cm depth over the preceding 15 minutes in cubic metres per cubic metre,0,1
 VWC_SOIL_10-MEAN_PREC-M3-PER-M3-PT30M-PT30M,,VWC_SOIL_10CM,M3-PER-M3,MEAN,PREC,PT30M,PT30M,Instantaneous soil volumetric water content at 10 cm depth over the preceding 30 minutes in cubic metres per cubic metre,0,1
+VWC_SOIL_10-MEAN_PREC-PCT-PT5M-PT1M,,VWC_SOIL_10CM,PCT,MEAN,PREC,PT5M,PT1M,Mean soil volumetric water content at 10 cm depth over the preceding minute in percent,0,100
 VWC_SOIL_10-MEAN_PREC-PCT-PT10M-PT10M,,VWC_SOIL_10CM,PCT,MEAN,PREC,PT10M,PT10M,Mean soil volumetric water content at 10 cm depth over the preceding 10 minutes in percent,0,100
 VWC_SOIL_10-MEAN_PREC-PCT-PT15M-PT15M,,VWC_SOIL_10CM,PCT,MEAN,PREC,PT15M,PT15M,Mean soil volumetric water content at 10 cm depth over the preceding 15 minutes in percent,0,100
 VWC_SOIL_10-MEAN_PREC-PCT-PT30M-PT30M,,VWC_SOIL_10CM,PCT,MEAN,PREC,PT30M,PT30M,Mean soil volumetric water content at 10 cm depth over the preceding 30 minutes in percent,0,100
@@ -494,6 +508,7 @@ VWC_SOIL_15-MEAN_PROC-M3-PER-M3-P1D-P1D,,VWC_SOIL_15CM,M3-PER-M3,MEAN,PROC,P1D,P
 VWC_SOIL_15-MEAN_PROC-PCT-P1D-P1D,,VWC_SOIL_15CM,PCT,MEAN,PROC,P1D,P1D,Mean soil volumetric water content at 15 cm depth over the proceeding day in percent,0,100
 VWC_SOIL_20-INST-PCT-PT10M-PT10M,,VWC_SOIL_20CM,PCT,NONE,INST,PT10M,PT10M,Instantaneous soil volumetric water content at 20 cm depth in percent,0,100
 VWC_SOIL_20-INST-PCT-PT30M-PT30M,,VWC_SOIL_20CM,PCT,NONE,INST,PT30M,PT30M,Instantaneous soil volumetric water content at 20 cm depth in percent,0,100
+VWC_SOIL_20-MEAN_PREC-PCT-PT5M-PT1M,,VWC_SOIL_20CM,PCT,MEAN,PREC,PT5M,PT1M,Mean soil volumetric water content at 20 cm depth over the preceding minute in percent,0,100
 VWC_SOIL_20-MEAN_PREC-M3-PER-M3-PT30M-PT30M,,VWC_SOIL_20CM,M3-PER-M3,MEAN,PREC,PT30M,PT30M,Instantaneous soil volumetric water content at 20 cm depth over the preceding 30 minutes in cubic metres per cubic metre,0,1
 VWC_SOIL_20-MEAN_PREC-PCT-PT10M-PT10M,,VWC_SOIL_20CM,PCT,MEAN,PREC,PT10M,PT10M,Mean soil volumetric water content at 20 cm depth over the preceding 10 minutes in percent,0,100
 VWC_SOIL_20-MEAN_PREC-PCT-PT15M-PT15M,,VWC_SOIL_20CM,PCT,MEAN,PREC,PT15M,PT15M,Mean soil volumetric water content at 20 cm depth over the preceding 15 minutes in percent,0,100
@@ -537,6 +552,7 @@ VWC_SOIL_50-INST-PCT-PT10M-PT10M,,VWC_SOIL_50CM,PCT,NONE,INST,PT10M,PT10M,Instan
 VWC_SOIL_50-INST-PCT-PT30M-PT30M,,VWC_SOIL_50CM,PCT,NONE,INST,PT30M,PT30M,Instantaneous soil volumetric water content at 50 cm depth in percent,0,100
 VWC_SOIL_50-MEAN_PREC-M3-PER-M3-PT15M-PT15M,,VWC_SOIL_50CM,M3-PER-M3,MEAN,PREC,PT15M,PT15M,Mean soil volumetric water content at 50 cm depth over the preceding 15 minutes in cubic metres per cubic metre,0,1
 VWC_SOIL_50-MEAN_PREC-M3-PER-M3-PT30M-PT30M,,VWC_SOIL_50CM,M3-PER-M3,MEAN,PREC,PT30M,PT30M,Instantaneous soil volumetric water content at 50 cm depth over the preceding 30 minutes in cubic metres per cubic metre,0,1
+VWC_SOIL_50-MEAN_PREC-PCT-PT5M-PT1M,,VWC_SOIL_50CM,PCT,MEAN,PREC,PT5M,PT1M,Mean soil volumetric water content at 50 cm depth over the preceding minute in percent,0,100
 VWC_SOIL_50-MEAN_PREC-PCT-PT10M-PT10M,,VWC_SOIL_50CM,PCT,MEAN,PREC,PT10M,PT10M,Mean soil volumetric water content at 50 cm depth over the preceding 10 minutes in percent,0,100
 VWC_SOIL_50-MEAN_PREC-PCT-PT15M-PT15M,,VWC_SOIL_50CM,PCT,MEAN,PREC,PT15M,PT15M,Mean soil volumetric water content at 50 cm depth over the preceding 15 minutes in percent,0,100
 VWC_SOIL_50-MEAN_PREC-PCT-PT30M-PT30M,,VWC_SOIL_50CM,PCT,MEAN,PREC,PT30M,PT30M,Mean soil volumetric water content at 50 cm depth over the preceding 30 minutes in percent,0,100
