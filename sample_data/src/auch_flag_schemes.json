@@ -1,0 +1,78 @@
+[
+    {
+        "id": "auch_correction_flag_scheme",
+        "label": "Auchencorth Moss Correction Flag Scheme",
+        "flag_type": "correction_flags",
+        "scheme": [
+            {
+                "name": "clip",
+                "description": "Clip values above or below threshold to the threshold.",
+                "value": 1
+            },
+            {
+                "name": "night_time_zero",
+                "description": "Night-time zero: Zero during the night. Values measured during the day are unaffected. Night time is calculated using the position of measurement and the sun position.",
+                "value": 2
+            }
+        ]
+    },
+    {
+        "id": "auch_quality_control_flag_scheme",
+        "label": "Auchencorth Moss Quality Control Flag Scheme",
+        "flag_type": "quality_control_flags",
+        "scheme": [
+            {
+                "name": "range",
+                "description": "Data fell outside of legitimate min and max.",
+                "value": 1
+            },
+            {
+                "name": "battery_v",
+                "description": "The battery voltage was too low to power the sensor properly.",
+                "value": 2
+            },
+            {
+                "name": "samples",
+                "description": "Too few samples were taken by the logger from the sensor within the measuring period.",
+                "value": 4
+            },
+            {
+                "name": "error_code",
+                "description": "The data value is an error code.",
+                "value": 8
+            },
+            {
+                "name": "spike",
+                "description": "Spike in the data detected.",
+                "value": 16
+            },
+            {
+                "name": "flatline",
+                "description": "Flat line in the data detected.",
+                "value": 32
+            }
+        ]
+    },
+    {
+        "id": "auch_infill_flag_scheme",
+        "label": "Auchencorth Moss Infill Flag Scheme",
+        "flag_type": "infill_flags",
+        "scheme": [
+            {
+                "name": "GAM",
+                "description": "GAM: Values are predicted from a GAM fitted to the non-missing data, using the local trend in time plus terms for the diurnal and seasonal cycles. The effect is similar to LOESS filtering but with the addition of the diurnal and seasonal trends, useful when multiple days are missing. Generally this is the best option for most variables.",
+                "value": 1
+            },
+            {
+                "name": "regression_covar",
+                "description": "Regression with covariate: Fits a model between the variable in question and another variable.",
+                "value": 2
+            },
+            {
+                "name": "regression_era5",
+                "description": "Regression with ERA5 covariate: values are predicted from a linear regression model fitted to using some other covariate selected from the ERA5 data set. ERA5 is a reanalysis data set based on weather forecasting models nudged with observations, run retrospectively so gives a consistent back-casting of weather variables. Generally this is the best option for variables when a local trend in time is not predictable e.g. rainfall",
+                "value": 4
+            }
+        ]
+    }
+]
