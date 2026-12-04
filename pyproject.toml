@@ -1,0 +1,14 @@
+[project]
+name = "fdri-discovery"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "gridded-metadata",
+    "record-spec[cli]",
+]
+
+[tool.uv.sources]
+record-spec = { git = "https://github.com/epimorphics/record-spec-python.git" }
+gridded-metadata = { git = "https://github.com/NERC-CEH/dri-gridded-mapper.git" }
