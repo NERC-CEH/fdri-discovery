@@ -49,7 +49,12 @@ resources:
           requires:
             IsPrivate: ["1", "T", "true", "True", "TRUE"]
           pattern: "true^^<xsd:boolean>"
-
+      "<fdri:decimalPlaces>":
+        - name: DatasetDecimalPlaces
+          requires:
+            PRECISION:
+          pattern: "{PRECISION}^^<xsd:integer>"
+  
   - name: RawTimeSeriesDistribution
     requires:
       PROCESS_LEVEL: RAW
