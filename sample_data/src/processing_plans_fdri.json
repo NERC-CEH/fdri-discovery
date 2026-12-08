@@ -5388,6 +5388,7 @@
       "input": "fdri-se-cfron-01-rs-swin_1min_raw",
       "steps": [
         "fdri-se-cfron-01-rs-swin_1min-load_raw",
+        "fdri-se-cfron-01-rs-swin_1min-correction-scalar",
         "fdri-se-cfron-01-rs-swin_1min-battery_v",
         "fdri-se-cfron-01-rs-swin_1min-range"
       ]
@@ -5398,6 +5399,7 @@
       "input": "fdri-se-cfron-01-rs-swout_1min_raw",
       "steps": [
         "fdri-se-cfron-01-rs-swout_1min-load_raw",
+        "fdri-se-cfron-01-rs-swout_1min-correction-scalar",
         "fdri-se-cfron-01-rs-swout_1min-battery_v",
         "fdri-se-cfron-01-rs-swout_1min-range"
       ]
@@ -5408,6 +5410,7 @@
       "input": "fdri-se-cfron-01-rs-lwin_1min_raw",
       "steps": [
         "fdri-se-cfron-01-rs-lwin_1min-load_raw",
+        "fdri-se-cfron-01-rs-lwin_1min-correction-lw_corr",
         "fdri-se-cfron-01-rs-lwin_1min-battery_v",
         "fdri-se-cfron-01-rs-lwin_1min-range"
       ]
@@ -5418,6 +5421,7 @@
       "input": "fdri-se-cfron-01-rs-lwout_1min_raw",
       "steps": [
         "fdri-se-cfron-01-rs-lwout_1min-load_raw",
+        "fdri-se-cfron-01-rs-lwout_1min-correction-lw_corr",
         "fdri-se-cfron-01-rs-lwout_1min-battery_v",
         "fdri-se-cfron-01-rs-lwout_1min-range"
       ]
