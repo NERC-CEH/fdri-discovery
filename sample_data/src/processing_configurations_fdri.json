@@ -979,6 +979,10 @@
         {
           "param": "correction_factor",
           "value": 82.64463
+        },
+        {
+          "param": "round",
+          "value": 2
         }
       ]
     },
@@ -1031,6 +1035,10 @@
         {
           "param": "correction_factor",
           "value": 72.20217
+        },
+        {
+          "param": "round",
+          "value": 2
         }
       ]
     },
@@ -1079,6 +1087,10 @@
         {
           "param": "correction_factor",
           "value": 84.74576
+        },
+        {
+          "param": "round",
+          "value": 2
         }
       ]
     },
@@ -1127,6 +1139,10 @@
         {
           "param": "correction_factor",
           "value": 70.02801
+        },
+        {
+          "param": "round",
+          "value": 2
         }
       ]
     },
@@ -6576,6 +6592,10 @@
         {
           "param": "correction_factor",
           "value": 70.12623
+        },
+        {
+          "param": "round",
+          "value": 2
         }
       ]
     },
@@ -6591,6 +6611,10 @@
         {
           "param": "correction_factor",
           "value": 71.94245
+        },
+        {
+          "param": "round",
+          "value": 2
         }
       ]
     },
@@ -7877,6 +7901,10 @@
         {
           "param": "correction_factor",
           "value": 68.72852
+        },
+        {
+          "param": "round",
+          "value": 2
         }
       ]
     },
@@ -7925,6 +7953,10 @@
         {
           "param": "correction_factor",
           "value": 80.38585
+        },
+        {
+          "param": "round",
+          "value": 2
         }
       ]
     },
@@ -11935,6 +11967,10 @@
         {
           "param": "correction_factor",
           "value": 74.8503
+        },
+        {
+          "param": "round",
+          "value": 2
         }
       ],
       "observation_interval": {
@@ -11949,6 +11985,10 @@
         {
           "param": "correction_factor",
           "value": 74.6826
+        },
+        {
+          "param": "round",
+          "value": 2
         }
       ],
       "observation_interval": {
@@ -11999,6 +12039,10 @@
         {
           "param": "correction_factor",
           "value": 1.0
+        },
+        {
+          "param": "round",
+          "value": 2
         }
       ],
       "observation_interval": {
@@ -12018,6 +12062,10 @@
         {
           "param": "correction_factor",
           "value": 83.05648
+        },
+        {
+          "param": "round",
+          "value": 2
         }
       ],
       "observation_interval": {
@@ -12036,6 +12084,10 @@
         {
           "param": "correction_factor",
           "value": 1.0
+        },
+        {
+          "param": "round",
+          "value": 2
         }
       ],
       "observation_interval": {
@@ -12055,6 +12107,10 @@
         {
           "param": "correction_factor",
           "value": 80.90615
+        },
+        {
+          "param": "round",
+          "value": 2
         }
       ],
       "observation_interval": {
