@@ -16640,6 +16640,17 @@
       ]
     },
     {
+      "id": "fdri-se-cfron-01-rs-swin_1min-correction-scalar",
+      "type": "correction",
+      "method": "SCALAR",
+      "parameters": [
+        {
+          "param": "correction_factor",
+          "value": 62.15040
+        }
+      ]
+    },
+    {
       "id": "fdri-se-cfron-01-rs-swin_1min-battery_v",
       "type": "qc",
       "method": "BATTERY_V",
@@ -16674,6 +16685,17 @@
       "method": "load",
       "dep_ts": [
         "fdri-se-cfron-01-rs-swout_1min_raw"
+      ]
+    },
+    {
+      "id": "fdri-se-cfron-01-rs-swout_1min-correction-scalar",
+      "type": "correction",
+      "method": "SCALAR",
+      "parameters": [
+        {
+          "param": "correction_factor",
+          "value": 75.47170
+        }
       ]
     },
     {
@@ -16714,6 +16736,21 @@
       ]
     },
     {
+      "id": "fdri-se-cfron-01-rs-lwin_1min-correction-lw_corr",
+      "type": "correction",
+      "method": "LW_CORR",
+      "inputs": {
+        "lw_unc": "fdri-se-cfron-01-rs-lwin_1min_raw",
+        "ta": "fdri-se-cfron-01-rs-tnr01_1min_raw"
+      },
+      "parameters": [
+        {
+          "param": "correction_factor",
+          "value": 78.36991
+        }
+      ]
+    },
+    {
       "id": "fdri-se-cfron-01-rs-lwin_1min-battery_v",
       "type": "qc",
       "method": "BATTERY_V",
@@ -16748,6 +16785,21 @@
       "method": "load",
       "dep_ts": [
         "fdri-se-cfron-01-rs-lwout_1min_raw"
+      ]
+    },
+    {
+      "id": "fdri-se-cfron-01-rs-lwout_1min-correction-lw_corr",
+      "type": "correction",
+      "method": "LW_CORR",
+      "inputs": {
+        "lw_unc": "fdri-se-cfron-01-rs-lwout_1min_raw",
+        "ta": "fdri-se-cfron-01-rs-tnr01_1min_raw"
+      },
+      "parameters": [
+        {
+          "param": "correction_factor",
+          "value": 79.30214
+        }
       ]
     },
     {

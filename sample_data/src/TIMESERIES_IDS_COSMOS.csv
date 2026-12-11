@@ -40,7 +40,7 @@ COSMOS-ALIC1-RH_30MIN_RAW,Relative humidity,ALIC1,ukceh-dri-staging-ingested,LIV
 COSMOS-ALIC1-RH_STD_30MIN_RAW,Relative humidity - standard deviation,ALIC1,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,RH_STD,time,RH-STDDEV_PREC-PCT-PT30M-PT30M,RAW,,1
 COSMOS-ALIC1-TA_30MIN_RAW,Air temperature,ALIC1,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA,time,TEMP_AIR-MEAN_PREC-DEGC-PT30M-PT30M,RAW,,
 COSMOS-ALIC1-TA_STD_30MIN_RAW,Air temperature - standard deviation,ALIC1,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA_STD,time,TEMP_AIR-STDDEV_PREC-DEGC-PT30M-PT30M,RAW,,1
-COSMOS-ALIC1-Q_30MIN_RAW,Absolute humidity,ALIC1,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,
+COSMOS-ALIC1-Q_30MIN_RAW,Absolute humidity,ALIC1,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-ALIC1-Q_STD_30MIN_RAW,Absolute humidity - standard deviation,ALIC1,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q_STD,time,Q-STDDEV_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-ALIC1-SWIN_30MIN_RAW,Incoming shortwave radiation,ALIC1,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN,time,SWIN-MEAN_PREC-WM-2-PT30M-PT30M,RAW,,
 COSMOS-ALIC1-SWIN_STD_30MIN_RAW,Incoming shortwave radiation - standard deviation,ALIC1,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN_STD,time,SWIN-STDDEV_PREC-WM-2-PT30M-PT30M,RAW,,1
@@ -226,7 +226,7 @@ COSMOS-BALRD-RH_30MIN_RAW,Relative humidity,BALRD,ukceh-dri-staging-ingested,LIV
 COSMOS-BALRD-RH_STD_30MIN_RAW,Relative humidity - standard deviation,BALRD,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,RH_STD,time,RH-STDDEV_PREC-PCT-PT30M-PT30M,RAW,,1
 COSMOS-BALRD-TA_30MIN_RAW,Air temperature,BALRD,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA,time,TEMP_AIR-MEAN_PREC-DEGC-PT30M-PT30M,RAW,,
 COSMOS-BALRD-TA_STD_30MIN_RAW,Air temperature - standard deviation,BALRD,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA_STD,time,TEMP_AIR-STDDEV_PREC-DEGC-PT30M-PT30M,RAW,,1
-COSMOS-BALRD-Q_30MIN_RAW,Absolute humidity,BALRD,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,
+COSMOS-BALRD-Q_30MIN_RAW,Absolute humidity,BALRD,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-BALRD-Q_STD_30MIN_RAW,Absolute humidity - standard deviation,BALRD,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q_STD,time,Q-STDDEV_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-BALRD-SWIN_30MIN_RAW,Incoming shortwave radiation,BALRD,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN,time,SWIN-MEAN_PREC-WM-2-PT30M-PT30M,RAW,,
 COSMOS-BALRD-SWIN_STD_30MIN_RAW,Incoming shortwave radiation - standard deviation,BALRD,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN_STD,time,SWIN-STDDEV_PREC-WM-2-PT30M-PT30M,RAW,,1
@@ -450,7 +450,7 @@ COSMOS-BICKL-RH_30MIN_RAW,Relative humidity,BICKL,ukceh-dri-staging-ingested,LIV
 COSMOS-BICKL-RH_STD_30MIN_RAW,Relative humidity - standard deviation,BICKL,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,RH_STD,time,RH-STDDEV_PREC-PCT-PT30M-PT30M,RAW,,1
 COSMOS-BICKL-TA_30MIN_RAW,Air temperature,BICKL,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA,time,TEMP_AIR-MEAN_PREC-DEGC-PT30M-PT30M,RAW,,
 COSMOS-BICKL-TA_STD_30MIN_RAW,Air temperature - standard deviation,BICKL,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA_STD,time,TEMP_AIR-STDDEV_PREC-DEGC-PT30M-PT30M,RAW,,1
-COSMOS-BICKL-Q_30MIN_RAW,Absolute humidity,BICKL,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,
+COSMOS-BICKL-Q_30MIN_RAW,Absolute humidity,BICKL,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-BICKL-Q_STD_30MIN_RAW,Absolute humidity - standard deviation,BICKL,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q_STD,time,Q-STDDEV_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-BICKL-SWIN_30MIN_RAW,Incoming shortwave radiation,BICKL,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN,time,SWIN-MEAN_PREC-WM-2-PT30M-PT30M,RAW,,
 COSMOS-BICKL-SWIN_STD_30MIN_RAW,Incoming shortwave radiation - standard deviation,BICKL,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN_STD,time,SWIN-STDDEV_PREC-WM-2-PT30M-PT30M,RAW,,1
@@ -676,7 +676,7 @@ COSMOS-BUNNY-RH_30MIN_RAW,Relative humidity,BUNNY,ukceh-dri-staging-ingested,LIV
 COSMOS-BUNNY-RH_STD_30MIN_RAW,Relative humidity - standard deviation,BUNNY,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,RH_STD,time,RH-STDDEV_PREC-PCT-PT30M-PT30M,RAW,,1
 COSMOS-BUNNY-TA_30MIN_RAW,Air temperature,BUNNY,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA,time,TEMP_AIR-MEAN_PREC-DEGC-PT30M-PT30M,RAW,,
 COSMOS-BUNNY-TA_STD_30MIN_RAW,Air temperature - standard deviation,BUNNY,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA_STD,time,TEMP_AIR-STDDEV_PREC-DEGC-PT30M-PT30M,RAW,,1
-COSMOS-BUNNY-Q_30MIN_RAW,Absolute humidity,BUNNY,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,
+COSMOS-BUNNY-Q_30MIN_RAW,Absolute humidity,BUNNY,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-BUNNY-Q_STD_30MIN_RAW,Absolute humidity - standard deviation,BUNNY,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q_STD,time,Q-STDDEV_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-BUNNY-SWIN_30MIN_RAW,Incoming shortwave radiation,BUNNY,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN,time,SWIN-MEAN_PREC-WM-2-PT30M-PT30M,RAW,,
 COSMOS-BUNNY-SWIN_STD_30MIN_RAW,Incoming shortwave radiation - standard deviation,BUNNY,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN_STD,time,SWIN-STDDEV_PREC-WM-2-PT30M-PT30M,RAW,,1
@@ -903,7 +903,7 @@ COSMOS-CARDT-RH_30MIN_RAW,Relative humidity,CARDT,ukceh-dri-staging-ingested,LIV
 COSMOS-CARDT-RH_STD_30MIN_RAW,Relative humidity - standard deviation,CARDT,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,RH_STD,time,RH-STDDEV_PREC-PCT-PT30M-PT30M,RAW,,1
 COSMOS-CARDT-TA_30MIN_RAW,Air temperature,CARDT,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA,time,TEMP_AIR-MEAN_PREC-DEGC-PT30M-PT30M,RAW,,
 COSMOS-CARDT-TA_STD_30MIN_RAW,Air temperature - standard deviation,CARDT,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA_STD,time,TEMP_AIR-STDDEV_PREC-DEGC-PT30M-PT30M,RAW,,1
-COSMOS-CARDT-Q_30MIN_RAW,Absolute humidity,CARDT,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,
+COSMOS-CARDT-Q_30MIN_RAW,Absolute humidity,CARDT,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-CARDT-Q_STD_30MIN_RAW,Absolute humidity - standard deviation,CARDT,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q_STD,time,Q-STDDEV_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-CARDT-SWIN_30MIN_RAW,Incoming shortwave radiation,CARDT,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN,time,SWIN-MEAN_PREC-WM-2-PT30M-PT30M,RAW,,
 COSMOS-CARDT-SWIN_STD_30MIN_RAW,Incoming shortwave radiation - standard deviation,CARDT,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN_STD,time,SWIN-STDDEV_PREC-WM-2-PT30M-PT30M,RAW,,1
@@ -1158,7 +1158,7 @@ COSMOS-CGARW-RH_30MIN_RAW,Relative humidity,CGARW,ukceh-dri-staging-ingested,LIV
 COSMOS-CGARW-RH_STD_30MIN_RAW,Relative humidity - standard deviation,CGARW,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,RH_STD,time,RH-STDDEV_PREC-PCT-PT30M-PT30M,RAW,,1
 COSMOS-CGARW-TA_30MIN_RAW,Air temperature,CGARW,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA,time,TEMP_AIR-MEAN_PREC-DEGC-PT30M-PT30M,RAW,,
 COSMOS-CGARW-TA_STD_30MIN_RAW,Air temperature - standard deviation,CGARW,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA_STD,time,TEMP_AIR-STDDEV_PREC-DEGC-PT30M-PT30M,RAW,,1
-COSMOS-CGARW-Q_30MIN_RAW,Absolute humidity,CGARW,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,
+COSMOS-CGARW-Q_30MIN_RAW,Absolute humidity,CGARW,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-CGARW-Q_STD_30MIN_RAW,Absolute humidity - standard deviation,CGARW,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q_STD,time,Q-STDDEV_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-CGARW-SWIN_30MIN_RAW,Incoming shortwave radiation,CGARW,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN,time,SWIN-MEAN_PREC-WM-2-PT30M-PT30M,RAW,,
 COSMOS-CGARW-SWIN_STD_30MIN_RAW,Incoming shortwave radiation - standard deviation,CGARW,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN_STD,time,SWIN-STDDEV_PREC-WM-2-PT30M-PT30M,RAW,,1
@@ -1494,7 +1494,7 @@ COSMOS-CHIMN-RH_30MIN_RAW,Relative humidity,CHIMN,ukceh-dri-staging-ingested,LIV
 COSMOS-CHIMN-RH_STD_30MIN_RAW,Relative humidity - standard deviation,CHIMN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,RH_STD,time,RH-STDDEV_PREC-PCT-PT30M-PT30M,RAW,,1
 COSMOS-CHIMN-TA_30MIN_RAW,Air temperature,CHIMN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA,time,TEMP_AIR-MEAN_PREC-DEGC-PT30M-PT30M,RAW,,
 COSMOS-CHIMN-TA_STD_30MIN_RAW,Air temperature - standard deviation,CHIMN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA_STD,time,TEMP_AIR-STDDEV_PREC-DEGC-PT30M-PT30M,RAW,,1
-COSMOS-CHIMN-Q_30MIN_RAW,Absolute humidity,CHIMN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,
+COSMOS-CHIMN-Q_30MIN_RAW,Absolute humidity,CHIMN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-CHIMN-Q_STD_30MIN_RAW,Absolute humidity - standard deviation,CHIMN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q_STD,time,Q-STDDEV_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-CHIMN-SWIN_30MIN_RAW,Incoming shortwave radiation,CHIMN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN,time,SWIN-MEAN_PREC-WM-2-PT30M-PT30M,RAW,,
 COSMOS-CHIMN-SWIN_STD_30MIN_RAW,Incoming shortwave radiation - standard deviation,CHIMN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN_STD,time,SWIN-STDDEV_PREC-WM-2-PT30M-PT30M,RAW,,1
@@ -1779,7 +1779,7 @@ COSMOS-CHOBH-RH_30MIN_RAW,Relative humidity,CHOBH,ukceh-dri-staging-ingested,LIV
 COSMOS-CHOBH-RH_STD_30MIN_RAW,Relative humidity - standard deviation,CHOBH,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,RH_STD,time,RH-STDDEV_PREC-PCT-PT30M-PT30M,RAW,,1
 COSMOS-CHOBH-TA_30MIN_RAW,Air temperature,CHOBH,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA,time,TEMP_AIR-MEAN_PREC-DEGC-PT30M-PT30M,RAW,,
 COSMOS-CHOBH-TA_STD_30MIN_RAW,Air temperature - standard deviation,CHOBH,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA_STD,time,TEMP_AIR-STDDEV_PREC-DEGC-PT30M-PT30M,RAW,,1
-COSMOS-CHOBH-Q_30MIN_RAW,Absolute humidity,CHOBH,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,
+COSMOS-CHOBH-Q_30MIN_RAW,Absolute humidity,CHOBH,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-CHOBH-Q_STD_30MIN_RAW,Absolute humidity - standard deviation,CHOBH,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q_STD,time,Q-STDDEV_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-CHOBH-SWIN_30MIN_RAW,Incoming shortwave radiation,CHOBH,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN,time,SWIN-MEAN_PREC-WM-2-PT30M-PT30M,RAW,,
 COSMOS-CHOBH-SWIN_STD_30MIN_RAW,Incoming shortwave radiation - standard deviation,CHOBH,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN_STD,time,SWIN-STDDEV_PREC-WM-2-PT30M-PT30M,RAW,,1
@@ -2034,7 +2034,7 @@ COSMOS-COCHN-RH_30MIN_RAW,Relative humidity,COCHN,ukceh-dri-staging-ingested,LIV
 COSMOS-COCHN-RH_STD_30MIN_RAW,Relative humidity - standard deviation,COCHN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,RH_STD,time,RH-STDDEV_PREC-PCT-PT30M-PT30M,RAW,,1
 COSMOS-COCHN-TA_30MIN_RAW,Air temperature,COCHN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA,time,TEMP_AIR-MEAN_PREC-DEGC-PT30M-PT30M,RAW,,
 COSMOS-COCHN-TA_STD_30MIN_RAW,Air temperature - standard deviation,COCHN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA_STD,time,TEMP_AIR-STDDEV_PREC-DEGC-PT30M-PT30M,RAW,,1
-COSMOS-COCHN-Q_30MIN_RAW,Absolute humidity,COCHN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,
+COSMOS-COCHN-Q_30MIN_RAW,Absolute humidity,COCHN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-COCHN-Q_STD_30MIN_RAW,Absolute humidity - standard deviation,COCHN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q_STD,time,Q-STDDEV_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-COCHN-SWIN_30MIN_RAW,Incoming shortwave radiation,COCHN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN,time,SWIN-MEAN_PREC-WM-2-PT30M-PT30M,RAW,,
 COSMOS-COCHN-SWIN_STD_30MIN_RAW,Incoming shortwave radiation - standard deviation,COCHN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN_STD,time,SWIN-STDDEV_PREC-WM-2-PT30M-PT30M,RAW,,1
@@ -2329,7 +2329,7 @@ COSMOS-COCLP-RH_30MIN_RAW,Relative humidity,COCLP,ukceh-dri-staging-ingested,LIV
 COSMOS-COCLP-RH_STD_30MIN_RAW,Relative humidity - standard deviation,COCLP,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,RH_STD,time,RH-STDDEV_PREC-PCT-PT30M-PT30M,RAW,,1
 COSMOS-COCLP-TA_30MIN_RAW,Air temperature,COCLP,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA,time,TEMP_AIR-MEAN_PREC-DEGC-PT30M-PT30M,RAW,,
 COSMOS-COCLP-TA_STD_30MIN_RAW,Air temperature - standard deviation,COCLP,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA_STD,time,TEMP_AIR-STDDEV_PREC-DEGC-PT30M-PT30M,RAW,,1
-COSMOS-COCLP-Q_30MIN_RAW,Absolute humidity,COCLP,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,
+COSMOS-COCLP-Q_30MIN_RAW,Absolute humidity,COCLP,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-COCLP-Q_STD_30MIN_RAW,Absolute humidity - standard deviation,COCLP,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q_STD,time,Q-STDDEV_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-COCLP-SWIN_30MIN_RAW,Incoming shortwave radiation,COCLP,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN,time,SWIN-MEAN_PREC-WM-2-PT30M-PT30M,RAW,,
 COSMOS-COCLP-SWIN_STD_30MIN_RAW,Incoming shortwave radiation - standard deviation,COCLP,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN_STD,time,SWIN-STDDEV_PREC-WM-2-PT30M-PT30M,RAW,,1
@@ -2553,7 +2553,7 @@ COSMOS-CRICH-RH_30MIN_RAW,Relative humidity,CRICH,ukceh-dri-staging-ingested,LIV
 COSMOS-CRICH-RH_STD_30MIN_RAW,Relative humidity - standard deviation,CRICH,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,RH_STD,time,RH-STDDEV_PREC-PCT-PT30M-PT30M,RAW,,1
 COSMOS-CRICH-TA_30MIN_RAW,Air temperature,CRICH,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA,time,TEMP_AIR-MEAN_PREC-DEGC-PT30M-PT30M,RAW,,
 COSMOS-CRICH-TA_STD_30MIN_RAW,Air temperature - standard deviation,CRICH,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA_STD,time,TEMP_AIR-STDDEV_PREC-DEGC-PT30M-PT30M,RAW,,1
-COSMOS-CRICH-Q_30MIN_RAW,Absolute humidity,CRICH,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,
+COSMOS-CRICH-Q_30MIN_RAW,Absolute humidity,CRICH,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-CRICH-Q_STD_30MIN_RAW,Absolute humidity - standard deviation,CRICH,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q_STD,time,Q-STDDEV_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-CRICH-SWIN_30MIN_RAW,Incoming shortwave radiation,CRICH,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN,time,SWIN-MEAN_PREC-WM-2-PT30M-PT30M,RAW,,
 COSMOS-CRICH-SWIN_STD_30MIN_RAW,Incoming shortwave radiation - standard deviation,CRICH,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN_STD,time,SWIN-STDDEV_PREC-WM-2-PT30M-PT30M,RAW,,1
@@ -2774,7 +2774,7 @@ COSMOS-EASTB-RH_30MIN_RAW,Relative humidity,EASTB,ukceh-dri-staging-ingested,LIV
 COSMOS-EASTB-RH_STD_30MIN_RAW,Relative humidity - standard deviation,EASTB,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,RH_STD,time,RH-STDDEV_PREC-PCT-PT30M-PT30M,RAW,,1
 COSMOS-EASTB-TA_30MIN_RAW,Air temperature,EASTB,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA,time,TEMP_AIR-MEAN_PREC-DEGC-PT30M-PT30M,RAW,,
 COSMOS-EASTB-TA_STD_30MIN_RAW,Air temperature - standard deviation,EASTB,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA_STD,time,TEMP_AIR-STDDEV_PREC-DEGC-PT30M-PT30M,RAW,,1
-COSMOS-EASTB-Q_30MIN_RAW,Absolute humidity,EASTB,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,
+COSMOS-EASTB-Q_30MIN_RAW,Absolute humidity,EASTB,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-EASTB-Q_STD_30MIN_RAW,Absolute humidity - standard deviation,EASTB,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q_STD,time,Q-STDDEV_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-EASTB-SWIN_30MIN_RAW,Incoming shortwave radiation,EASTB,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN,time,SWIN-MEAN_PREC-WM-2-PT30M-PT30M,RAW,,
 COSMOS-EASTB-SWIN_STD_30MIN_RAW,Incoming shortwave radiation - standard deviation,EASTB,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN_STD,time,SWIN-STDDEV_PREC-WM-2-PT30M-PT30M,RAW,,1
@@ -3050,7 +3050,7 @@ COSMOS-ELMST-RH_30MIN_RAW,Relative humidity,ELMST,ukceh-dri-staging-ingested,LIV
 COSMOS-ELMST-RH_STD_30MIN_RAW,Relative humidity - standard deviation,ELMST,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,RH_STD,time,RH-STDDEV_PREC-PCT-PT30M-PT30M,RAW,,1
 COSMOS-ELMST-TA_30MIN_RAW,Air temperature,ELMST,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA,time,TEMP_AIR-MEAN_PREC-DEGC-PT30M-PT30M,RAW,,
 COSMOS-ELMST-TA_STD_30MIN_RAW,Air temperature - standard deviation,ELMST,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA_STD,time,TEMP_AIR-STDDEV_PREC-DEGC-PT30M-PT30M,RAW,,1
-COSMOS-ELMST-Q_30MIN_RAW,Absolute humidity,ELMST,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,
+COSMOS-ELMST-Q_30MIN_RAW,Absolute humidity,ELMST,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-ELMST-Q_STD_30MIN_RAW,Absolute humidity - standard deviation,ELMST,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q_STD,time,Q-STDDEV_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-ELMST-SWIN_30MIN_RAW,Incoming shortwave radiation,ELMST,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN,time,SWIN-MEAN_PREC-WM-2-PT30M-PT30M,RAW,,
 COSMOS-ELMST-SWIN_STD_30MIN_RAW,Incoming shortwave radiation - standard deviation,ELMST,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN_STD,time,SWIN-STDDEV_PREC-WM-2-PT30M-PT30M,RAW,,1
@@ -3348,7 +3348,7 @@ COSMOS-EUSTN-RH_30MIN_RAW,Relative humidity,EUSTN,ukceh-dri-staging-ingested,LIV
 COSMOS-EUSTN-RH_STD_30MIN_RAW,Relative humidity - standard deviation,EUSTN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,RH_STD,time,RH-STDDEV_PREC-PCT-PT30M-PT30M,RAW,,1
 COSMOS-EUSTN-TA_30MIN_RAW,Air temperature,EUSTN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA,time,TEMP_AIR-MEAN_PREC-DEGC-PT30M-PT30M,RAW,,
 COSMOS-EUSTN-TA_STD_30MIN_RAW,Air temperature - standard deviation,EUSTN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA_STD,time,TEMP_AIR-STDDEV_PREC-DEGC-PT30M-PT30M,RAW,,1
-COSMOS-EUSTN-Q_30MIN_RAW,Absolute humidity,EUSTN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,
+COSMOS-EUSTN-Q_30MIN_RAW,Absolute humidity,EUSTN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-EUSTN-Q_STD_30MIN_RAW,Absolute humidity - standard deviation,EUSTN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q_STD,time,Q-STDDEV_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-EUSTN-SWIN_30MIN_RAW,Incoming shortwave radiation,EUSTN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN,time,SWIN-MEAN_PREC-WM-2-PT30M-PT30M,RAW,,
 COSMOS-EUSTN-SWIN_STD_30MIN_RAW,Incoming shortwave radiation - standard deviation,EUSTN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN_STD,time,SWIN-STDDEV_PREC-WM-2-PT30M-PT30M,RAW,,1
@@ -3652,7 +3652,7 @@ COSMOS-FINCH-RH_30MIN_RAW,Relative humidity,FINCH,ukceh-dri-staging-ingested,LIV
 COSMOS-FINCH-RH_STD_30MIN_RAW,Relative humidity - standard deviation,FINCH,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,RH_STD,time,RH-STDDEV_PREC-PCT-PT30M-PT30M,RAW,,1
 COSMOS-FINCH-TA_30MIN_RAW,Air temperature,FINCH,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA,time,TEMP_AIR-MEAN_PREC-DEGC-PT30M-PT30M,RAW,,
 COSMOS-FINCH-TA_STD_30MIN_RAW,Air temperature - standard deviation,FINCH,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA_STD,time,TEMP_AIR-STDDEV_PREC-DEGC-PT30M-PT30M,RAW,,1
-COSMOS-FINCH-Q_30MIN_RAW,Absolute humidity,FINCH,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,
+COSMOS-FINCH-Q_30MIN_RAW,Absolute humidity,FINCH,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-FINCH-Q_STD_30MIN_RAW,Absolute humidity - standard deviation,FINCH,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q_STD,time,Q-STDDEV_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-FINCH-SWIN_30MIN_RAW,Incoming shortwave radiation,FINCH,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN,time,SWIN-MEAN_PREC-WM-2-PT30M-PT30M,RAW,,
 COSMOS-FINCH-SWIN_STD_30MIN_RAW,Incoming shortwave radiation - standard deviation,FINCH,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN_STD,time,SWIN-STDDEV_PREC-WM-2-PT30M-PT30M,RAW,,1
@@ -3952,7 +3952,7 @@ COSMOS-FIVET-RH_30MIN_RAW,Relative humidity,FIVET,ukceh-dri-staging-ingested,LIV
 COSMOS-FIVET-RH_STD_30MIN_RAW,Relative humidity - standard deviation,FIVET,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,RH_STD,time,RH-STDDEV_PREC-PCT-PT30M-PT30M,RAW,,1
 COSMOS-FIVET-TA_30MIN_RAW,Air temperature,FIVET,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA,time,TEMP_AIR-MEAN_PREC-DEGC-PT30M-PT30M,RAW,,
 COSMOS-FIVET-TA_STD_30MIN_RAW,Air temperature - standard deviation,FIVET,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA_STD,time,TEMP_AIR-STDDEV_PREC-DEGC-PT30M-PT30M,RAW,,1
-COSMOS-FIVET-Q_30MIN_RAW,Absolute humidity,FIVET,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,
+COSMOS-FIVET-Q_30MIN_RAW,Absolute humidity,FIVET,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-FIVET-Q_STD_30MIN_RAW,Absolute humidity - standard deviation,FIVET,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q_STD,time,Q-STDDEV_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-FIVET-SWIN_30MIN_RAW,Incoming shortwave radiation,FIVET,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN,time,SWIN-MEAN_PREC-WM-2-PT30M-PT30M,RAW,,
 COSMOS-FIVET-SWIN_STD_30MIN_RAW,Incoming shortwave radiation - standard deviation,FIVET,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN_STD,time,SWIN-STDDEV_PREC-WM-2-PT30M-PT30M,RAW,,1
@@ -4225,7 +4225,7 @@ COSMOS-GISBN-RH_30MIN_RAW,Relative humidity,GISBN,ukceh-dri-staging-ingested,LIV
 COSMOS-GISBN-RH_STD_30MIN_RAW,Relative humidity - standard deviation,GISBN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,RH_STD,time,RH-STDDEV_PREC-PCT-PT30M-PT30M,RAW,,1
 COSMOS-GISBN-TA_30MIN_RAW,Air temperature,GISBN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA,time,TEMP_AIR-MEAN_PREC-DEGC-PT30M-PT30M,RAW,,
 COSMOS-GISBN-TA_STD_30MIN_RAW,Air temperature - standard deviation,GISBN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA_STD,time,TEMP_AIR-STDDEV_PREC-DEGC-PT30M-PT30M,RAW,,1
-COSMOS-GISBN-Q_30MIN_RAW,Absolute humidity,GISBN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,
+COSMOS-GISBN-Q_30MIN_RAW,Absolute humidity,GISBN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-GISBN-Q_STD_30MIN_RAW,Absolute humidity - standard deviation,GISBN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q_STD,time,Q-STDDEV_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-GISBN-SWIN_30MIN_RAW,Incoming shortwave radiation,GISBN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN,time,SWIN-MEAN_PREC-WM-2-PT30M-PT30M,RAW,,
 COSMOS-GISBN-SWIN_STD_30MIN_RAW,Incoming shortwave radiation - standard deviation,GISBN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN_STD,time,SWIN-STDDEV_PREC-WM-2-PT30M-PT30M,RAW,,1
@@ -4477,7 +4477,7 @@ COSMOS-GLENS-RH_30MIN_RAW,Relative humidity,GLENS,ukceh-dri-staging-ingested,LIV
 COSMOS-GLENS-RH_STD_30MIN_RAW,Relative humidity - standard deviation,GLENS,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,RH_STD,time,RH-STDDEV_PREC-PCT-PT30M-PT30M,RAW,,1
 COSMOS-GLENS-TA_30MIN_RAW,Air temperature,GLENS,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA,time,TEMP_AIR-MEAN_PREC-DEGC-PT30M-PT30M,RAW,,
 COSMOS-GLENS-TA_STD_30MIN_RAW,Air temperature - standard deviation,GLENS,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA_STD,time,TEMP_AIR-STDDEV_PREC-DEGC-PT30M-PT30M,RAW,,1
-COSMOS-GLENS-Q_30MIN_RAW,Absolute humidity,GLENS,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,
+COSMOS-GLENS-Q_30MIN_RAW,Absolute humidity,GLENS,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-GLENS-Q_STD_30MIN_RAW,Absolute humidity - standard deviation,GLENS,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q_STD,time,Q-STDDEV_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-GLENS-SWIN_30MIN_RAW,Incoming shortwave radiation,GLENS,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN,time,SWIN-MEAN_PREC-WM-2-PT30M-PT30M,RAW,,
 COSMOS-GLENS-SWIN_STD_30MIN_RAW,Incoming shortwave radiation - standard deviation,GLENS,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN_STD,time,SWIN-STDDEV_PREC-WM-2-PT30M-PT30M,RAW,,1
@@ -4753,7 +4753,7 @@ COSMOS-GLENW-RH_30MIN_RAW,Relative humidity,GLENW,ukceh-dri-staging-ingested,LIV
 COSMOS-GLENW-RH_STD_30MIN_RAW,Relative humidity - standard deviation,GLENW,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,RH_STD,time,RH-STDDEV_PREC-PCT-PT30M-PT30M,RAW,,1
 COSMOS-GLENW-TA_30MIN_RAW,Air temperature,GLENW,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA,time,TEMP_AIR-MEAN_PREC-DEGC-PT30M-PT30M,RAW,,
 COSMOS-GLENW-TA_STD_30MIN_RAW,Air temperature - standard deviation,GLENW,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA_STD,time,TEMP_AIR-STDDEV_PREC-DEGC-PT30M-PT30M,RAW,,1
-COSMOS-GLENW-Q_30MIN_RAW,Absolute humidity,GLENW,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,
+COSMOS-GLENW-Q_30MIN_RAW,Absolute humidity,GLENW,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-GLENW-Q_STD_30MIN_RAW,Absolute humidity - standard deviation,GLENW,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q_STD,time,Q-STDDEV_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-GLENW-SWIN_30MIN_RAW,Incoming shortwave radiation,GLENW,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN,time,SWIN-MEAN_PREC-WM-2-PT30M-PT30M,RAW,,
 COSMOS-GLENW-SWIN_STD_30MIN_RAW,Incoming shortwave radiation - standard deviation,GLENW,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN_STD,time,SWIN-STDDEV_PREC-WM-2-PT30M-PT30M,RAW,,1
@@ -5051,7 +5051,7 @@ COSMOS-HADLW-RH_30MIN_RAW,Relative humidity,HADLW,ukceh-dri-staging-ingested,LIV
 COSMOS-HADLW-RH_STD_30MIN_RAW,Relative humidity - standard deviation,HADLW,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,RH_STD,time,RH-STDDEV_PREC-PCT-PT30M-PT30M,RAW,,1
 COSMOS-HADLW-TA_30MIN_RAW,Air temperature,HADLW,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA,time,TEMP_AIR-MEAN_PREC-DEGC-PT30M-PT30M,RAW,,
 COSMOS-HADLW-TA_STD_30MIN_RAW,Air temperature - standard deviation,HADLW,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA_STD,time,TEMP_AIR-STDDEV_PREC-DEGC-PT30M-PT30M,RAW,,1
-COSMOS-HADLW-Q_30MIN_RAW,Absolute humidity,HADLW,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,
+COSMOS-HADLW-Q_30MIN_RAW,Absolute humidity,HADLW,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-HADLW-Q_STD_30MIN_RAW,Absolute humidity - standard deviation,HADLW,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q_STD,time,Q-STDDEV_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-HADLW-SWIN_30MIN_RAW,Incoming shortwave radiation,HADLW,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN,time,SWIN-MEAN_PREC-WM-2-PT30M-PT30M,RAW,,
 COSMOS-HADLW-SWIN_STD_30MIN_RAW,Incoming shortwave radiation - standard deviation,HADLW,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN_STD,time,SWIN-STDDEV_PREC-WM-2-PT30M-PT30M,RAW,,1
@@ -5318,7 +5318,7 @@ COSMOS-HARTW-RH_30MIN_RAW,Relative humidity,HARTW,ukceh-dri-staging-ingested,LIV
 COSMOS-HARTW-RH_STD_30MIN_RAW,Relative humidity - standard deviation,HARTW,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,RH_STD,time,RH-STDDEV_PREC-PCT-PT30M-PT30M,RAW,,1
 COSMOS-HARTW-TA_30MIN_RAW,Air temperature,HARTW,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA,time,TEMP_AIR-MEAN_PREC-DEGC-PT30M-PT30M,RAW,,
 COSMOS-HARTW-TA_STD_30MIN_RAW,Air temperature - standard deviation,HARTW,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA_STD,time,TEMP_AIR-STDDEV_PREC-DEGC-PT30M-PT30M,RAW,,1
-COSMOS-HARTW-Q_30MIN_RAW,Absolute humidity,HARTW,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,
+COSMOS-HARTW-Q_30MIN_RAW,Absolute humidity,HARTW,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-HARTW-Q_STD_30MIN_RAW,Absolute humidity - standard deviation,HARTW,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q_STD,time,Q-STDDEV_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-HARTW-SWIN_30MIN_RAW,Incoming shortwave radiation,HARTW,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN,time,SWIN-MEAN_PREC-WM-2-PT30M-PT30M,RAW,,
 COSMOS-HARTW-SWIN_STD_30MIN_RAW,Incoming shortwave radiation - standard deviation,HARTW,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN_STD,time,SWIN-STDDEV_PREC-WM-2-PT30M-PT30M,RAW,,1
@@ -5535,7 +5535,7 @@ COSMOS-HARWD-RH_30MIN_RAW,Relative humidity,HARWD,ukceh-dri-staging-ingested,LIV
 COSMOS-HARWD-RH_STD_30MIN_RAW,Relative humidity - standard deviation,HARWD,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,RH_STD,time,RH-STDDEV_PREC-PCT-PT30M-PT30M,RAW,,1
 COSMOS-HARWD-TA_30MIN_RAW,Air temperature,HARWD,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA,time,TEMP_AIR-MEAN_PREC-DEGC-PT30M-PT30M,RAW,,
 COSMOS-HARWD-TA_STD_30MIN_RAW,Air temperature - standard deviation,HARWD,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA_STD,time,TEMP_AIR-STDDEV_PREC-DEGC-PT30M-PT30M,RAW,,1
-COSMOS-HARWD-Q_30MIN_RAW,Absolute humidity,HARWD,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,
+COSMOS-HARWD-Q_30MIN_RAW,Absolute humidity,HARWD,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-HARWD-Q_STD_30MIN_RAW,Absolute humidity - standard deviation,HARWD,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q_STD,time,Q-STDDEV_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-HARWD-SWIN_30MIN_RAW,Incoming shortwave radiation,HARWD,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN,time,SWIN-MEAN_PREC-WM-2-PT30M-PT30M,RAW,,
 COSMOS-HARWD-SWIN_STD_30MIN_RAW,Incoming shortwave radiation - standard deviation,HARWD,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN_STD,time,SWIN-STDDEV_PREC-WM-2-PT30M-PT30M,RAW,,1
@@ -5724,7 +5724,7 @@ COSMOS-HENFS-RH_30MIN_RAW,Relative humidity,HENFS,ukceh-dri-staging-ingested,LIV
 COSMOS-HENFS-RH_STD_30MIN_RAW,Relative humidity - standard deviation,HENFS,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,RH_STD,time,RH-STDDEV_PREC-PCT-PT30M-PT30M,RAW,,1
 COSMOS-HENFS-TA_30MIN_RAW,Air temperature,HENFS,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA,time,TEMP_AIR-MEAN_PREC-DEGC-PT30M-PT30M,RAW,,
 COSMOS-HENFS-TA_STD_30MIN_RAW,Air temperature - standard deviation,HENFS,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA_STD,time,TEMP_AIR-STDDEV_PREC-DEGC-PT30M-PT30M,RAW,,1
-COSMOS-HENFS-Q_30MIN_RAW,Absolute humidity,HENFS,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,
+COSMOS-HENFS-Q_30MIN_RAW,Absolute humidity,HENFS,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-HENFS-Q_STD_30MIN_RAW,Absolute humidity - standard deviation,HENFS,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q_STD,time,Q-STDDEV_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-HENFS-SWIN_30MIN_RAW,Incoming shortwave radiation,HENFS,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN,time,SWIN-MEAN_PREC-WM-2-PT30M-PT30M,RAW,,
 COSMOS-HENFS-SWIN_STD_30MIN_RAW,Incoming shortwave radiation - standard deviation,HENFS,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN_STD,time,SWIN-STDDEV_PREC-WM-2-PT30M-PT30M,RAW,,1
@@ -5979,7 +5979,7 @@ COSMOS-HILLB-RH_30MIN_RAW,Relative humidity,HILLB,ukceh-dri-staging-ingested,LIV
 COSMOS-HILLB-RH_STD_30MIN_RAW,Relative humidity - standard deviation,HILLB,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,RH_STD,time,RH-STDDEV_PREC-PCT-PT30M-PT30M,RAW,,1
 COSMOS-HILLB-TA_30MIN_RAW,Air temperature,HILLB,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA,time,TEMP_AIR-MEAN_PREC-DEGC-PT30M-PT30M,RAW,,
 COSMOS-HILLB-TA_STD_30MIN_RAW,Air temperature - standard deviation,HILLB,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA_STD,time,TEMP_AIR-STDDEV_PREC-DEGC-PT30M-PT30M,RAW,,1
-COSMOS-HILLB-Q_30MIN_RAW,Absolute humidity,HILLB,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,
+COSMOS-HILLB-Q_30MIN_RAW,Absolute humidity,HILLB,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-HILLB-Q_STD_30MIN_RAW,Absolute humidity - standard deviation,HILLB,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q_STD,time,Q-STDDEV_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-HILLB-SWIN_30MIN_RAW,Incoming shortwave radiation,HILLB,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN,time,SWIN-MEAN_PREC-WM-2-PT30M-PT30M,RAW,,
 COSMOS-HILLB-SWIN_STD_30MIN_RAW,Incoming shortwave radiation - standard deviation,HILLB,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN_STD,time,SWIN-STDDEV_PREC-WM-2-PT30M-PT30M,RAW,,1
@@ -6283,7 +6283,7 @@ COSMOS-HLACY-RH_30MIN_RAW,Relative humidity,HLACY,ukceh-dri-staging-ingested,LIV
 COSMOS-HLACY-RH_STD_30MIN_RAW,Relative humidity - standard deviation,HLACY,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,RH_STD,time,RH-STDDEV_PREC-PCT-PT30M-PT30M,RAW,,1
 COSMOS-HLACY-TA_30MIN_RAW,Air temperature,HLACY,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA,time,TEMP_AIR-MEAN_PREC-DEGC-PT30M-PT30M,RAW,,
 COSMOS-HLACY-TA_STD_30MIN_RAW,Air temperature - standard deviation,HLACY,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA_STD,time,TEMP_AIR-STDDEV_PREC-DEGC-PT30M-PT30M,RAW,,1
-COSMOS-HLACY-Q_30MIN_RAW,Absolute humidity,HLACY,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,
+COSMOS-HLACY-Q_30MIN_RAW,Absolute humidity,HLACY,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-HLACY-Q_STD_30MIN_RAW,Absolute humidity - standard deviation,HLACY,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q_STD,time,Q-STDDEV_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-HLACY-SWIN_30MIN_RAW,Incoming shortwave radiation,HLACY,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN,time,SWIN-MEAN_PREC-WM-2-PT30M-PT30M,RAW,,
 COSMOS-HLACY-SWIN_STD_30MIN_RAW,Incoming shortwave radiation - standard deviation,HLACY,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN_STD,time,SWIN-STDDEV_PREC-WM-2-PT30M-PT30M,RAW,,1
@@ -6560,7 +6560,7 @@ COSMOS-HOLLN-RH_30MIN_RAW,Relative humidity,HOLLN,ukceh-dri-staging-ingested,LIV
 COSMOS-HOLLN-RH_STD_30MIN_RAW,Relative humidity - standard deviation,HOLLN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,RH_STD,time,RH-STDDEV_PREC-PCT-PT30M-PT30M,RAW,,1
 COSMOS-HOLLN-TA_30MIN_RAW,Air temperature,HOLLN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA,time,TEMP_AIR-MEAN_PREC-DEGC-PT30M-PT30M,RAW,,
 COSMOS-HOLLN-TA_STD_30MIN_RAW,Air temperature - standard deviation,HOLLN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA_STD,time,TEMP_AIR-STDDEV_PREC-DEGC-PT30M-PT30M,RAW,,1
-COSMOS-HOLLN-Q_30MIN_RAW,Absolute humidity,HOLLN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,
+COSMOS-HOLLN-Q_30MIN_RAW,Absolute humidity,HOLLN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-HOLLN-Q_STD_30MIN_RAW,Absolute humidity - standard deviation,HOLLN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q_STD,time,Q-STDDEV_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-HOLLN-SWIN_30MIN_RAW,Incoming shortwave radiation,HOLLN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN,time,SWIN-MEAN_PREC-WM-2-PT30M-PT30M,RAW,,
 COSMOS-HOLLN-SWIN_STD_30MIN_RAW,Incoming shortwave radiation - standard deviation,HOLLN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN_STD,time,SWIN-STDDEV_PREC-WM-2-PT30M-PT30M,RAW,,1
@@ -6817,7 +6817,7 @@ COSMOS-HYBRY-RH_30MIN_RAW,Relative humidity,HYBRY,ukceh-dri-staging-ingested,LIV
 COSMOS-HYBRY-RH_STD_30MIN_RAW,Relative humidity - standard deviation,HYBRY,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,RH_STD,time,RH-STDDEV_PREC-PCT-PT30M-PT30M,RAW,,1
 COSMOS-HYBRY-TA_30MIN_RAW,Air temperature,HYBRY,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA,time,TEMP_AIR-MEAN_PREC-DEGC-PT30M-PT30M,RAW,,
 COSMOS-HYBRY-TA_STD_30MIN_RAW,Air temperature - standard deviation,HYBRY,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA_STD,time,TEMP_AIR-STDDEV_PREC-DEGC-PT30M-PT30M,RAW,,1
-COSMOS-HYBRY-Q_30MIN_RAW,Absolute humidity,HYBRY,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,
+COSMOS-HYBRY-Q_30MIN_RAW,Absolute humidity,HYBRY,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-HYBRY-Q_STD_30MIN_RAW,Absolute humidity - standard deviation,HYBRY,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q_STD,time,Q-STDDEV_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-HYBRY-SWIN_30MIN_RAW,Incoming shortwave radiation,HYBRY,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN,time,SWIN-MEAN_PREC-WM-2-PT30M-PT30M,RAW,,
 COSMOS-HYBRY-SWIN_STD_30MIN_RAW,Incoming shortwave radiation - standard deviation,HYBRY,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN_STD,time,SWIN-STDDEV_PREC-WM-2-PT30M-PT30M,RAW,,1
@@ -7084,7 +7084,7 @@ COSMOS-LIZRD-RH_30MIN_RAW,Relative humidity,LIZRD,ukceh-dri-staging-ingested,LIV
 COSMOS-LIZRD-RH_STD_30MIN_RAW,Relative humidity - standard deviation,LIZRD,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,RH_STD,time,RH-STDDEV_PREC-PCT-PT30M-PT30M,RAW,,1
 COSMOS-LIZRD-TA_30MIN_RAW,Air temperature,LIZRD,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA,time,TEMP_AIR-MEAN_PREC-DEGC-PT30M-PT30M,RAW,,
 COSMOS-LIZRD-TA_STD_30MIN_RAW,Air temperature - standard deviation,LIZRD,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA_STD,time,TEMP_AIR-STDDEV_PREC-DEGC-PT30M-PT30M,RAW,,1
-COSMOS-LIZRD-Q_30MIN_RAW,Absolute humidity,LIZRD,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,
+COSMOS-LIZRD-Q_30MIN_RAW,Absolute humidity,LIZRD,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-LIZRD-Q_STD_30MIN_RAW,Absolute humidity - standard deviation,LIZRD,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q_STD,time,Q-STDDEV_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-LIZRD-SWIN_30MIN_RAW,Incoming shortwave radiation,LIZRD,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN,time,SWIN-MEAN_PREC-WM-2-PT30M-PT30M,RAW,,
 COSMOS-LIZRD-SWIN_STD_30MIN_RAW,Incoming shortwave radiation - standard deviation,LIZRD,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN_STD,time,SWIN-STDDEV_PREC-WM-2-PT30M-PT30M,RAW,,1
@@ -7343,7 +7343,7 @@ COSMOS-LODTN-RH_30MIN_RAW,Relative humidity,LODTN,ukceh-dri-staging-ingested,LIV
 COSMOS-LODTN-RH_STD_30MIN_RAW,Relative humidity - standard deviation,LODTN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,RH_STD,time,RH-STDDEV_PREC-PCT-PT30M-PT30M,RAW,,1
 COSMOS-LODTN-TA_30MIN_RAW,Air temperature,LODTN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA,time,TEMP_AIR-MEAN_PREC-DEGC-PT30M-PT30M,RAW,,
 COSMOS-LODTN-TA_STD_30MIN_RAW,Air temperature - standard deviation,LODTN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA_STD,time,TEMP_AIR-STDDEV_PREC-DEGC-PT30M-PT30M,RAW,,1
-COSMOS-LODTN-Q_30MIN_RAW,Absolute humidity,LODTN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,
+COSMOS-LODTN-Q_30MIN_RAW,Absolute humidity,LODTN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-LODTN-Q_STD_30MIN_RAW,Absolute humidity - standard deviation,LODTN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q_STD,time,Q-STDDEV_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-LODTN-SWIN_30MIN_RAW,Incoming shortwave radiation,LODTN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN,time,SWIN-MEAN_PREC-WM-2-PT30M-PT30M,RAW,,
 COSMOS-LODTN-SWIN_STD_30MIN_RAW,Incoming shortwave radiation - standard deviation,LODTN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN_STD,time,SWIN-STDDEV_PREC-WM-2-PT30M-PT30M,RAW,,1
@@ -7622,7 +7622,7 @@ COSMOS-LULLN-RH_30MIN_RAW,Relative humidity,LULLN,ukceh-dri-staging-ingested,LIV
 COSMOS-LULLN-RH_STD_30MIN_RAW,Relative humidity - standard deviation,LULLN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,RH_STD,time,RH-STDDEV_PREC-PCT-PT30M-PT30M,RAW,,1
 COSMOS-LULLN-TA_30MIN_RAW,Air temperature,LULLN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA,time,TEMP_AIR-MEAN_PREC-DEGC-PT30M-PT30M,RAW,,
 COSMOS-LULLN-TA_STD_30MIN_RAW,Air temperature - standard deviation,LULLN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA_STD,time,TEMP_AIR-STDDEV_PREC-DEGC-PT30M-PT30M,RAW,,1
-COSMOS-LULLN-Q_30MIN_RAW,Absolute humidity,LULLN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,
+COSMOS-LULLN-Q_30MIN_RAW,Absolute humidity,LULLN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-LULLN-Q_STD_30MIN_RAW,Absolute humidity - standard deviation,LULLN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q_STD,time,Q-STDDEV_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-LULLN-SWIN_30MIN_RAW,Incoming shortwave radiation,LULLN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN,time,SWIN-MEAN_PREC-WM-2-PT30M-PT30M,RAW,,
 COSMOS-LULLN-SWIN_STD_30MIN_RAW,Incoming shortwave radiation - standard deviation,LULLN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN_STD,time,SWIN-STDDEV_PREC-WM-2-PT30M-PT30M,RAW,,1
@@ -7846,7 +7846,7 @@ COSMOS-MOORH-RH_30MIN_RAW,Relative humidity,MOORH,ukceh-dri-staging-ingested,LIV
 COSMOS-MOORH-RH_STD_30MIN_RAW,Relative humidity - standard deviation,MOORH,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,RH_STD,time,RH-STDDEV_PREC-PCT-PT30M-PT30M,RAW,,1
 COSMOS-MOORH-TA_30MIN_RAW,Air temperature,MOORH,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA,time,TEMP_AIR-MEAN_PREC-DEGC-PT30M-PT30M,RAW,,
 COSMOS-MOORH-TA_STD_30MIN_RAW,Air temperature - standard deviation,MOORH,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA_STD,time,TEMP_AIR-STDDEV_PREC-DEGC-PT30M-PT30M,RAW,,1
-COSMOS-MOORH-Q_30MIN_RAW,Absolute humidity,MOORH,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,
+COSMOS-MOORH-Q_30MIN_RAW,Absolute humidity,MOORH,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-MOORH-Q_STD_30MIN_RAW,Absolute humidity - standard deviation,MOORH,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q_STD,time,Q-STDDEV_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-MOORH-SWIN_30MIN_RAW,Incoming shortwave radiation,MOORH,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN,time,SWIN-MEAN_PREC-WM-2-PT30M-PT30M,RAW,,
 COSMOS-MOORH-SWIN_STD_30MIN_RAW,Incoming shortwave radiation - standard deviation,MOORH,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN_STD,time,SWIN-STDDEV_PREC-WM-2-PT30M-PT30M,RAW,,1
@@ -8128,7 +8128,7 @@ COSMOS-MOREM-RH_30MIN_RAW,Relative humidity,MOREM,ukceh-dri-staging-ingested,LIV
 COSMOS-MOREM-RH_STD_30MIN_RAW,Relative humidity - standard deviation,MOREM,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,RH_STD,time,RH-STDDEV_PREC-PCT-PT30M-PT30M,RAW,,1
 COSMOS-MOREM-TA_30MIN_RAW,Air temperature,MOREM,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA,time,TEMP_AIR-MEAN_PREC-DEGC-PT30M-PT30M,RAW,,
 COSMOS-MOREM-TA_STD_30MIN_RAW,Air temperature - standard deviation,MOREM,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA_STD,time,TEMP_AIR-STDDEV_PREC-DEGC-PT30M-PT30M,RAW,,1
-COSMOS-MOREM-Q_30MIN_RAW,Absolute humidity,MOREM,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,
+COSMOS-MOREM-Q_30MIN_RAW,Absolute humidity,MOREM,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-MOREM-Q_STD_30MIN_RAW,Absolute humidity - standard deviation,MOREM,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q_STD,time,Q-STDDEV_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-MOREM-SWIN_30MIN_RAW,Incoming shortwave radiation,MOREM,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN,time,SWIN-MEAN_PREC-WM-2-PT30M-PT30M,RAW,,
 COSMOS-MOREM-SWIN_STD_30MIN_RAW,Incoming shortwave radiation - standard deviation,MOREM,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN_STD,time,SWIN-STDDEV_PREC-WM-2-PT30M-PT30M,RAW,,1
@@ -8397,7 +8397,7 @@ COSMOS-MORLY-RH_30MIN_RAW,Relative humidity,MORLY,ukceh-dri-staging-ingested,LIV
 COSMOS-MORLY-RH_STD_30MIN_RAW,Relative humidity - standard deviation,MORLY,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,RH_STD,time,RH-STDDEV_PREC-PCT-PT30M-PT30M,RAW,,1
 COSMOS-MORLY-TA_30MIN_RAW,Air temperature,MORLY,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA,time,TEMP_AIR-MEAN_PREC-DEGC-PT30M-PT30M,RAW,,
 COSMOS-MORLY-TA_STD_30MIN_RAW,Air temperature - standard deviation,MORLY,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA_STD,time,TEMP_AIR-STDDEV_PREC-DEGC-PT30M-PT30M,RAW,,1
-COSMOS-MORLY-Q_30MIN_RAW,Absolute humidity,MORLY,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,
+COSMOS-MORLY-Q_30MIN_RAW,Absolute humidity,MORLY,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-MORLY-Q_STD_30MIN_RAW,Absolute humidity - standard deviation,MORLY,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q_STD,time,Q-STDDEV_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-MORLY-SWIN_30MIN_RAW,Incoming shortwave radiation,MORLY,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN,time,SWIN-MEAN_PREC-WM-2-PT30M-PT30M,RAW,,
 COSMOS-MORLY-SWIN_STD_30MIN_RAW,Incoming shortwave radiation - standard deviation,MORLY,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN_STD,time,SWIN-STDDEV_PREC-WM-2-PT30M-PT30M,RAW,,1
@@ -8615,7 +8615,7 @@ COSMOS-NWYKE-RH_30MIN_RAW,Relative humidity,NWYKE,ukceh-dri-staging-ingested,LIV
 COSMOS-NWYKE-RH_STD_30MIN_RAW,Relative humidity - standard deviation,NWYKE,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,RH_STD,time,RH-STDDEV_PREC-PCT-PT30M-PT30M,RAW,,1
 COSMOS-NWYKE-TA_30MIN_RAW,Air temperature,NWYKE,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA,time,TEMP_AIR-MEAN_PREC-DEGC-PT30M-PT30M,RAW,,
 COSMOS-NWYKE-TA_STD_30MIN_RAW,Air temperature - standard deviation,NWYKE,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA_STD,time,TEMP_AIR-STDDEV_PREC-DEGC-PT30M-PT30M,RAW,,1
-COSMOS-NWYKE-Q_30MIN_RAW,Absolute humidity,NWYKE,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,
+COSMOS-NWYKE-Q_30MIN_RAW,Absolute humidity,NWYKE,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-NWYKE-Q_STD_30MIN_RAW,Absolute humidity - standard deviation,NWYKE,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q_STD,time,Q-STDDEV_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-NWYKE-SWIN_30MIN_RAW,Incoming shortwave radiation,NWYKE,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN,time,SWIN-MEAN_PREC-WM-2-PT30M-PT30M,RAW,,
 COSMOS-NWYKE-SWIN_STD_30MIN_RAW,Incoming shortwave radiation - standard deviation,NWYKE,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN_STD,time,SWIN-STDDEV_PREC-WM-2-PT30M-PT30M,RAW,,1
@@ -8837,7 +8837,7 @@ COSMOS-PLYNL-RH_30MIN_RAW,Relative humidity,PLYNL,ukceh-dri-staging-ingested,LIV
 COSMOS-PLYNL-RH_STD_30MIN_RAW,Relative humidity - standard deviation,PLYNL,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,RH_STD,time,RH-STDDEV_PREC-PCT-PT30M-PT30M,RAW,,1
 COSMOS-PLYNL-TA_30MIN_RAW,Air temperature,PLYNL,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA,time,TEMP_AIR-MEAN_PREC-DEGC-PT30M-PT30M,RAW,,
 COSMOS-PLYNL-TA_STD_30MIN_RAW,Air temperature - standard deviation,PLYNL,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA_STD,time,TEMP_AIR-STDDEV_PREC-DEGC-PT30M-PT30M,RAW,,1
-COSMOS-PLYNL-Q_30MIN_RAW,Absolute humidity,PLYNL,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,
+COSMOS-PLYNL-Q_30MIN_RAW,Absolute humidity,PLYNL,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-PLYNL-Q_STD_30MIN_RAW,Absolute humidity - standard deviation,PLYNL,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q_STD,time,Q-STDDEV_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-PLYNL-SWIN_30MIN_RAW,Incoming shortwave radiation,PLYNL,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN,time,SWIN-MEAN_PREC-WM-2-PT30M-PT30M,RAW,,
 COSMOS-PLYNL-SWIN_STD_30MIN_RAW,Incoming shortwave radiation - standard deviation,PLYNL,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN_STD,time,SWIN-STDDEV_PREC-WM-2-PT30M-PT30M,RAW,,1
@@ -9081,7 +9081,7 @@ COSMOS-PORTN-RH_30MIN_RAW,Relative humidity,PORTN,ukceh-dri-staging-ingested,LIV
 COSMOS-PORTN-RH_STD_30MIN_RAW,Relative humidity - standard deviation,PORTN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,RH_STD,time,RH-STDDEV_PREC-PCT-PT30M-PT30M,RAW,,1
 COSMOS-PORTN-TA_30MIN_RAW,Air temperature,PORTN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA,time,TEMP_AIR-MEAN_PREC-DEGC-PT30M-PT30M,RAW,,
 COSMOS-PORTN-TA_STD_30MIN_RAW,Air temperature - standard deviation,PORTN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA_STD,time,TEMP_AIR-STDDEV_PREC-DEGC-PT30M-PT30M,RAW,,1
-COSMOS-PORTN-Q_30MIN_RAW,Absolute humidity,PORTN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,
+COSMOS-PORTN-Q_30MIN_RAW,Absolute humidity,PORTN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-PORTN-Q_STD_30MIN_RAW,Absolute humidity - standard deviation,PORTN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q_STD,time,Q-STDDEV_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-PORTN-SWIN_30MIN_RAW,Incoming shortwave radiation,PORTN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN,time,SWIN-MEAN_PREC-WM-2-PT30M-PT30M,RAW,,
 COSMOS-PORTN-SWIN_STD_30MIN_RAW,Incoming shortwave radiation - standard deviation,PORTN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN_STD,time,SWIN-STDDEV_PREC-WM-2-PT30M-PT30M,RAW,,1
@@ -9299,7 +9299,7 @@ COSMOS-RDMER-RH_30MIN_RAW,Relative humidity,RDMER,ukceh-dri-staging-ingested,LIV
 COSMOS-RDMER-RH_STD_30MIN_RAW,Relative humidity - standard deviation,RDMER,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,RH_STD,time,RH-STDDEV_PREC-PCT-PT30M-PT30M,RAW,,1
 COSMOS-RDMER-TA_30MIN_RAW,Air temperature,RDMER,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA,time,TEMP_AIR-MEAN_PREC-DEGC-PT30M-PT30M,RAW,,
 COSMOS-RDMER-TA_STD_30MIN_RAW,Air temperature - standard deviation,RDMER,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA_STD,time,TEMP_AIR-STDDEV_PREC-DEGC-PT30M-PT30M,RAW,,1
-COSMOS-RDMER-Q_30MIN_RAW,Absolute humidity,RDMER,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,
+COSMOS-RDMER-Q_30MIN_RAW,Absolute humidity,RDMER,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-RDMER-Q_STD_30MIN_RAW,Absolute humidity - standard deviation,RDMER,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q_STD,time,Q-STDDEV_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-RDMER-SWIN_30MIN_RAW,Incoming shortwave radiation,RDMER,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN,time,SWIN-MEAN_PREC-WM-2-PT30M-PT30M,RAW,,
 COSMOS-RDMER-SWIN_STD_30MIN_RAW,Incoming shortwave radiation - standard deviation,RDMER,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN_STD,time,SWIN-STDDEV_PREC-WM-2-PT30M-PT30M,RAW,,1
@@ -9524,7 +9524,7 @@ COSMOS-REDHL-RH_30MIN_RAW,Relative humidity,REDHL,ukceh-dri-staging-ingested,LIV
 COSMOS-REDHL-RH_STD_30MIN_RAW,Relative humidity - standard deviation,REDHL,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,RH_STD,time,RH-STDDEV_PREC-PCT-PT30M-PT30M,RAW,,1
 COSMOS-REDHL-TA_30MIN_RAW,Air temperature,REDHL,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA,time,TEMP_AIR-MEAN_PREC-DEGC-PT30M-PT30M,RAW,,
 COSMOS-REDHL-TA_STD_30MIN_RAW,Air temperature - standard deviation,REDHL,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA_STD,time,TEMP_AIR-STDDEV_PREC-DEGC-PT30M-PT30M,RAW,,1
-COSMOS-REDHL-Q_30MIN_RAW,Absolute humidity,REDHL,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,
+COSMOS-REDHL-Q_30MIN_RAW,Absolute humidity,REDHL,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-REDHL-Q_STD_30MIN_RAW,Absolute humidity - standard deviation,REDHL,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q_STD,time,Q-STDDEV_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-REDHL-SWIN_30MIN_RAW,Incoming shortwave radiation,REDHL,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN,time,SWIN-MEAN_PREC-WM-2-PT30M-PT30M,RAW,,
 COSMOS-REDHL-SWIN_STD_30MIN_RAW,Incoming shortwave radiation - standard deviation,REDHL,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN_STD,time,SWIN-STDDEV_PREC-WM-2-PT30M-PT30M,RAW,,1
@@ -9776,7 +9776,7 @@ COSMOS-RISEH-RH_30MIN_RAW,Relative humidity,RISEH,ukceh-dri-staging-ingested,LIV
 COSMOS-RISEH-RH_STD_30MIN_RAW,Relative humidity - standard deviation,RISEH,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,RH_STD,time,RH-STDDEV_PREC-PCT-PT30M-PT30M,RAW,,1
 COSMOS-RISEH-TA_30MIN_RAW,Air temperature,RISEH,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA,time,TEMP_AIR-MEAN_PREC-DEGC-PT30M-PT30M,RAW,,
 COSMOS-RISEH-TA_STD_30MIN_RAW,Air temperature - standard deviation,RISEH,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA_STD,time,TEMP_AIR-STDDEV_PREC-DEGC-PT30M-PT30M,RAW,,1
-COSMOS-RISEH-Q_30MIN_RAW,Absolute humidity,RISEH,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,
+COSMOS-RISEH-Q_30MIN_RAW,Absolute humidity,RISEH,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-RISEH-Q_STD_30MIN_RAW,Absolute humidity - standard deviation,RISEH,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q_STD,time,Q-STDDEV_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-RISEH-SWIN_30MIN_RAW,Incoming shortwave radiation,RISEH,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN,time,SWIN-MEAN_PREC-WM-2-PT30M-PT30M,RAW,,
 COSMOS-RISEH-SWIN_STD_30MIN_RAW,Incoming shortwave radiation - standard deviation,RISEH,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN_STD,time,SWIN-STDDEV_PREC-WM-2-PT30M-PT30M,RAW,,1
@@ -10048,7 +10048,7 @@ COSMOS-ROTHD-RH_30MIN_RAW,Relative humidity,ROTHD,ukceh-dri-staging-ingested,LIV
 COSMOS-ROTHD-RH_STD_30MIN_RAW,Relative humidity - standard deviation,ROTHD,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,RH_STD,time,RH-STDDEV_PREC-PCT-PT30M-PT30M,RAW,,1
 COSMOS-ROTHD-TA_30MIN_RAW,Air temperature,ROTHD,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA,time,TEMP_AIR-MEAN_PREC-DEGC-PT30M-PT30M,RAW,,
 COSMOS-ROTHD-TA_STD_30MIN_RAW,Air temperature - standard deviation,ROTHD,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA_STD,time,TEMP_AIR-STDDEV_PREC-DEGC-PT30M-PT30M,RAW,,1
-COSMOS-ROTHD-Q_30MIN_RAW,Absolute humidity,ROTHD,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,
+COSMOS-ROTHD-Q_30MIN_RAW,Absolute humidity,ROTHD,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-ROTHD-Q_STD_30MIN_RAW,Absolute humidity - standard deviation,ROTHD,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q_STD,time,Q-STDDEV_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-ROTHD-SWIN_30MIN_RAW,Incoming shortwave radiation,ROTHD,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN,time,SWIN-MEAN_PREC-WM-2-PT30M-PT30M,RAW,,
 COSMOS-ROTHD-SWIN_STD_30MIN_RAW,Incoming shortwave radiation - standard deviation,ROTHD,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN_STD,time,SWIN-STDDEV_PREC-WM-2-PT30M-PT30M,RAW,,1
@@ -10312,7 +10312,7 @@ COSMOS-SHEEP-RH_30MIN_RAW,Relative humidity,SHEEP,ukceh-dri-staging-ingested,LIV
 COSMOS-SHEEP-RH_STD_30MIN_RAW,Relative humidity - standard deviation,SHEEP,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,RH_STD,time,RH-STDDEV_PREC-PCT-PT30M-PT30M,RAW,,1
 COSMOS-SHEEP-TA_30MIN_RAW,Air temperature,SHEEP,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA,time,TEMP_AIR-MEAN_PREC-DEGC-PT30M-PT30M,RAW,,
 COSMOS-SHEEP-TA_STD_30MIN_RAW,Air temperature - standard deviation,SHEEP,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA_STD,time,TEMP_AIR-STDDEV_PREC-DEGC-PT30M-PT30M,RAW,,1
-COSMOS-SHEEP-Q_30MIN_RAW,Absolute humidity,SHEEP,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,
+COSMOS-SHEEP-Q_30MIN_RAW,Absolute humidity,SHEEP,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-SHEEP-Q_STD_30MIN_RAW,Absolute humidity - standard deviation,SHEEP,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q_STD,time,Q-STDDEV_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-SHEEP-SWIN_30MIN_RAW,Incoming shortwave radiation,SHEEP,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN,time,SWIN-MEAN_PREC-WM-2-PT30M-PT30M,RAW,,
 COSMOS-SHEEP-SWIN_STD_30MIN_RAW,Incoming shortwave radiation - standard deviation,SHEEP,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN_STD,time,SWIN-STDDEV_PREC-WM-2-PT30M-PT30M,RAW,,1
@@ -10594,7 +10594,7 @@ COSMOS-SOURH-RH_30MIN_RAW,Relative humidity,SOURH,ukceh-dri-staging-ingested,LIV
 COSMOS-SOURH-RH_STD_30MIN_RAW,Relative humidity - standard deviation,SOURH,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,RH_STD,time,RH-STDDEV_PREC-PCT-PT30M-PT30M,RAW,,1
 COSMOS-SOURH-TA_30MIN_RAW,Air temperature,SOURH,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA,time,TEMP_AIR-MEAN_PREC-DEGC-PT30M-PT30M,RAW,,
 COSMOS-SOURH-TA_STD_30MIN_RAW,Air temperature - standard deviation,SOURH,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA_STD,time,TEMP_AIR-STDDEV_PREC-DEGC-PT30M-PT30M,RAW,,1
-COSMOS-SOURH-Q_30MIN_RAW,Absolute humidity,SOURH,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,
+COSMOS-SOURH-Q_30MIN_RAW,Absolute humidity,SOURH,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-SOURH-Q_STD_30MIN_RAW,Absolute humidity - standard deviation,SOURH,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q_STD,time,Q-STDDEV_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-SOURH-SWIN_30MIN_RAW,Incoming shortwave radiation,SOURH,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN,time,SWIN-MEAN_PREC-WM-2-PT30M-PT30M,RAW,,
 COSMOS-SOURH-SWIN_STD_30MIN_RAW,Incoming shortwave radiation - standard deviation,SOURH,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN_STD,time,SWIN-STDDEV_PREC-WM-2-PT30M-PT30M,RAW,,1
@@ -10871,7 +10871,7 @@ COSMOS-SPENF-RH_30MIN_RAW,Relative humidity,SPENF,ukceh-dri-staging-ingested,LIV
 COSMOS-SPENF-RH_STD_30MIN_RAW,Relative humidity - standard deviation,SPENF,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,RH_STD,time,RH-STDDEV_PREC-PCT-PT30M-PT30M,RAW,,1
 COSMOS-SPENF-TA_30MIN_RAW,Air temperature,SPENF,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA,time,TEMP_AIR-MEAN_PREC-DEGC-PT30M-PT30M,RAW,,
 COSMOS-SPENF-TA_STD_30MIN_RAW,Air temperature - standard deviation,SPENF,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA_STD,time,TEMP_AIR-STDDEV_PREC-DEGC-PT30M-PT30M,RAW,,1
-COSMOS-SPENF-Q_30MIN_RAW,Absolute humidity,SPENF,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,
+COSMOS-SPENF-Q_30MIN_RAW,Absolute humidity,SPENF,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-SPENF-Q_STD_30MIN_RAW,Absolute humidity - standard deviation,SPENF,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q_STD,time,Q-STDDEV_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-SPENF-SWIN_30MIN_RAW,Incoming shortwave radiation,SPENF,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN,time,SWIN-MEAN_PREC-WM-2-PT30M-PT30M,RAW,,
 COSMOS-SPENF-SWIN_STD_30MIN_RAW,Incoming shortwave radiation - standard deviation,SPENF,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN_STD,time,SWIN-STDDEV_PREC-WM-2-PT30M-PT30M,RAW,,1
@@ -11147,7 +11147,7 @@ COSMOS-STGHT-RH_30MIN_RAW,Relative humidity,STGHT,ukceh-dri-staging-ingested,LIV
 COSMOS-STGHT-RH_STD_30MIN_RAW,Relative humidity - standard deviation,STGHT,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,RH_STD,time,RH-STDDEV_PREC-PCT-PT30M-PT30M,RAW,,1
 COSMOS-STGHT-TA_30MIN_RAW,Air temperature,STGHT,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA,time,TEMP_AIR-MEAN_PREC-DEGC-PT30M-PT30M,RAW,,
 COSMOS-STGHT-TA_STD_30MIN_RAW,Air temperature - standard deviation,STGHT,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA_STD,time,TEMP_AIR-STDDEV_PREC-DEGC-PT30M-PT30M,RAW,,1
-COSMOS-STGHT-Q_30MIN_RAW,Absolute humidity,STGHT,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,
+COSMOS-STGHT-Q_30MIN_RAW,Absolute humidity,STGHT,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-STGHT-Q_STD_30MIN_RAW,Absolute humidity - standard deviation,STGHT,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q_STD,time,Q-STDDEV_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-STGHT-SWIN_30MIN_RAW,Incoming shortwave radiation,STGHT,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN,time,SWIN-MEAN_PREC-WM-2-PT30M-PT30M,RAW,,
 COSMOS-STGHT-SWIN_STD_30MIN_RAW,Incoming shortwave radiation - standard deviation,STGHT,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN_STD,time,SWIN-STDDEV_PREC-WM-2-PT30M-PT30M,RAW,,1
@@ -11375,7 +11375,7 @@ COSMOS-STIPS-RH_30MIN_RAW,Relative humidity,STIPS,ukceh-dri-staging-ingested,LIV
 COSMOS-STIPS-RH_STD_30MIN_RAW,Relative humidity - standard deviation,STIPS,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,RH_STD,time,RH-STDDEV_PREC-PCT-PT30M-PT30M,RAW,,1
 COSMOS-STIPS-TA_30MIN_RAW,Air temperature,STIPS,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA,time,TEMP_AIR-MEAN_PREC-DEGC-PT30M-PT30M,RAW,,
 COSMOS-STIPS-TA_STD_30MIN_RAW,Air temperature - standard deviation,STIPS,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA_STD,time,TEMP_AIR-STDDEV_PREC-DEGC-PT30M-PT30M,RAW,,1
-COSMOS-STIPS-Q_30MIN_RAW,Absolute humidity,STIPS,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,
+COSMOS-STIPS-Q_30MIN_RAW,Absolute humidity,STIPS,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-STIPS-Q_STD_30MIN_RAW,Absolute humidity - standard deviation,STIPS,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q_STD,time,Q-STDDEV_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-STIPS-SWIN_30MIN_RAW,Incoming shortwave radiation,STIPS,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN,time,SWIN-MEAN_PREC-WM-2-PT30M-PT30M,RAW,,
 COSMOS-STIPS-SWIN_STD_30MIN_RAW,Incoming shortwave radiation - standard deviation,STIPS,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN_STD,time,SWIN-STDDEV_PREC-WM-2-PT30M-PT30M,RAW,,1
@@ -11637,7 +11637,7 @@ COSMOS-SYDLG-RH_30MIN_RAW,Relative humidity,SYDLG,ukceh-dri-staging-ingested,LIV
 COSMOS-SYDLG-RH_STD_30MIN_RAW,Relative humidity - standard deviation,SYDLG,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,RH_STD,time,RH-STDDEV_PREC-PCT-PT30M-PT30M,RAW,,1
 COSMOS-SYDLG-TA_30MIN_RAW,Air temperature,SYDLG,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA,time,TEMP_AIR-MEAN_PREC-DEGC-PT30M-PT30M,RAW,,
 COSMOS-SYDLG-TA_STD_30MIN_RAW,Air temperature - standard deviation,SYDLG,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA_STD,time,TEMP_AIR-STDDEV_PREC-DEGC-PT30M-PT30M,RAW,,1
-COSMOS-SYDLG-Q_30MIN_RAW,Absolute humidity,SYDLG,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,
+COSMOS-SYDLG-Q_30MIN_RAW,Absolute humidity,SYDLG,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-SYDLG-Q_STD_30MIN_RAW,Absolute humidity - standard deviation,SYDLG,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q_STD,time,Q-STDDEV_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-SYDLG-SWIN_30MIN_RAW,Incoming shortwave radiation,SYDLG,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN,time,SWIN-MEAN_PREC-WM-2-PT30M-PT30M,RAW,,
 COSMOS-SYDLG-SWIN_STD_30MIN_RAW,Incoming shortwave radiation - standard deviation,SYDLG,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN_STD,time,SWIN-STDDEV_PREC-WM-2-PT30M-PT30M,RAW,,1
@@ -11905,7 +11905,7 @@ COSMOS-TADHM-RH_30MIN_RAW,Relative humidity,TADHM,ukceh-dri-staging-ingested,LIV
 COSMOS-TADHM-RH_STD_30MIN_RAW,Relative humidity - standard deviation,TADHM,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,RH_STD,time,RH-STDDEV_PREC-PCT-PT30M-PT30M,RAW,,1
 COSMOS-TADHM-TA_30MIN_RAW,Air temperature,TADHM,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA,time,TEMP_AIR-MEAN_PREC-DEGC-PT30M-PT30M,RAW,,
 COSMOS-TADHM-TA_STD_30MIN_RAW,Air temperature - standard deviation,TADHM,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA_STD,time,TEMP_AIR-STDDEV_PREC-DEGC-PT30M-PT30M,RAW,,1
-COSMOS-TADHM-Q_30MIN_RAW,Absolute humidity,TADHM,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,
+COSMOS-TADHM-Q_30MIN_RAW,Absolute humidity,TADHM,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-TADHM-Q_STD_30MIN_RAW,Absolute humidity - standard deviation,TADHM,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q_STD,time,Q-STDDEV_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-TADHM-SWIN_30MIN_RAW,Incoming shortwave radiation,TADHM,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN,time,SWIN-MEAN_PREC-WM-2-PT30M-PT30M,RAW,,
 COSMOS-TADHM-SWIN_STD_30MIN_RAW,Incoming shortwave radiation - standard deviation,TADHM,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN_STD,time,SWIN-STDDEV_PREC-WM-2-PT30M-PT30M,RAW,,1
@@ -12167,7 +12167,7 @@ COSMOS-WADDN-RH_30MIN_RAW,Relative humidity,WADDN,ukceh-dri-staging-ingested,LIV
 COSMOS-WADDN-RH_STD_30MIN_RAW,Relative humidity - standard deviation,WADDN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,RH_STD,time,RH-STDDEV_PREC-PCT-PT30M-PT30M,RAW,,1
 COSMOS-WADDN-TA_30MIN_RAW,Air temperature,WADDN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA,time,TEMP_AIR-MEAN_PREC-DEGC-PT30M-PT30M,RAW,,
 COSMOS-WADDN-TA_STD_30MIN_RAW,Air temperature - standard deviation,WADDN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA_STD,time,TEMP_AIR-STDDEV_PREC-DEGC-PT30M-PT30M,RAW,,1
-COSMOS-WADDN-Q_30MIN_RAW,Absolute humidity,WADDN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,
+COSMOS-WADDN-Q_30MIN_RAW,Absolute humidity,WADDN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-WADDN-Q_STD_30MIN_RAW,Absolute humidity - standard deviation,WADDN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q_STD,time,Q-STDDEV_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-WADDN-SWIN_30MIN_RAW,Incoming shortwave radiation,WADDN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN,time,SWIN-MEAN_PREC-WM-2-PT30M-PT30M,RAW,,
 COSMOS-WADDN-SWIN_STD_30MIN_RAW,Incoming shortwave radiation - standard deviation,WADDN,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN_STD,time,SWIN-STDDEV_PREC-WM-2-PT30M-PT30M,RAW,,1
@@ -12476,7 +12476,7 @@ COSMOS-WIMPL-RH_30MIN_RAW,Relative humidity,WIMPL,ukceh-dri-staging-ingested,LIV
 COSMOS-WIMPL-RH_STD_30MIN_RAW,Relative humidity - standard deviation,WIMPL,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,RH_STD,time,RH-STDDEV_PREC-PCT-PT30M-PT30M,RAW,,1
 COSMOS-WIMPL-TA_30MIN_RAW,Air temperature,WIMPL,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA,time,TEMP_AIR-MEAN_PREC-DEGC-PT30M-PT30M,RAW,,
 COSMOS-WIMPL-TA_STD_30MIN_RAW,Air temperature - standard deviation,WIMPL,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA_STD,time,TEMP_AIR-STDDEV_PREC-DEGC-PT30M-PT30M,RAW,,1
-COSMOS-WIMPL-Q_30MIN_RAW,Absolute humidity,WIMPL,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,
+COSMOS-WIMPL-Q_30MIN_RAW,Absolute humidity,WIMPL,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-WIMPL-Q_STD_30MIN_RAW,Absolute humidity - standard deviation,WIMPL,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q_STD,time,Q-STDDEV_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-WIMPL-SWIN_30MIN_RAW,Incoming shortwave radiation,WIMPL,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN,time,SWIN-MEAN_PREC-WM-2-PT30M-PT30M,RAW,,
 COSMOS-WIMPL-SWIN_STD_30MIN_RAW,Incoming shortwave radiation - standard deviation,WIMPL,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN_STD,time,SWIN-STDDEV_PREC-WM-2-PT30M-PT30M,RAW,,1
@@ -12781,7 +12781,7 @@ COSMOS-WRTTL-RH_30MIN_RAW,Relative humidity,WRTTL,ukceh-dri-staging-ingested,LIV
 COSMOS-WRTTL-RH_STD_30MIN_RAW,Relative humidity - standard deviation,WRTTL,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,RH_STD,time,RH-STDDEV_PREC-PCT-PT30M-PT30M,RAW,,1
 COSMOS-WRTTL-TA_30MIN_RAW,Air temperature,WRTTL,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA,time,TEMP_AIR-MEAN_PREC-DEGC-PT30M-PT30M,RAW,,
 COSMOS-WRTTL-TA_STD_30MIN_RAW,Air temperature - standard deviation,WRTTL,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA_STD,time,TEMP_AIR-STDDEV_PREC-DEGC-PT30M-PT30M,RAW,,1
-COSMOS-WRTTL-Q_30MIN_RAW,Absolute humidity,WRTTL,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,
+COSMOS-WRTTL-Q_30MIN_RAW,Absolute humidity,WRTTL,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-WRTTL-Q_STD_30MIN_RAW,Absolute humidity - standard deviation,WRTTL,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q_STD,time,Q-STDDEV_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-WRTTL-SWIN_30MIN_RAW,Incoming shortwave radiation,WRTTL,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN,time,SWIN-MEAN_PREC-WM-2-PT30M-PT30M,RAW,,
 COSMOS-WRTTL-SWIN_STD_30MIN_RAW,Incoming shortwave radiation - standard deviation,WRTTL,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN_STD,time,SWIN-STDDEV_PREC-WM-2-PT30M-PT30M,RAW,,1
@@ -13045,7 +13045,7 @@ COSMOS-WYTH1-RH_30MIN_RAW,Relative humidity,WYTH1,ukceh-dri-staging-ingested,LIV
 COSMOS-WYTH1-RH_STD_30MIN_RAW,Relative humidity - standard deviation,WYTH1,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,RH_STD,time,RH-STDDEV_PREC-PCT-PT30M-PT30M,RAW,,1
 COSMOS-WYTH1-TA_30MIN_RAW,Air temperature,WYTH1,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA,time,TEMP_AIR-MEAN_PREC-DEGC-PT30M-PT30M,RAW,,
 COSMOS-WYTH1-TA_STD_30MIN_RAW,Air temperature - standard deviation,WYTH1,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA_STD,time,TEMP_AIR-STDDEV_PREC-DEGC-PT30M-PT30M,RAW,,1
-COSMOS-WYTH1-Q_30MIN_RAW,Absolute humidity,WYTH1,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,
+COSMOS-WYTH1-Q_30MIN_RAW,Absolute humidity,WYTH1,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-WYTH1-Q_STD_30MIN_RAW,Absolute humidity - standard deviation,WYTH1,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q_STD,time,Q-STDDEV_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-WYTH1-SWIN_30MIN_RAW,Incoming shortwave radiation,WYTH1,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN,time,SWIN-MEAN_PREC-WM-2-PT30M-PT30M,RAW,,
 COSMOS-WYTH1-SWIN_STD_30MIN_RAW,Incoming shortwave radiation - standard deviation,WYTH1,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN_STD,time,SWIN-STDDEV_PREC-WM-2-PT30M-PT30M,RAW,,1
@@ -13626,7 +13626,7 @@ COSMOS-CAMBO-RH_30MIN_RAW,Relative humidity,CAMBO,ukceh-dri-staging-ingested,LIV
 COSMOS-CAMBO-RH_STD_30MIN_RAW,Relative humidity - standard deviation,CAMBO,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,RH_STD,time,RH-STDDEV_PREC-PCT-PT30M-PT30M,RAW,,1
 COSMOS-CAMBO-TA_30MIN_RAW,Air temperature,CAMBO,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA,time,TEMP_AIR-MEAN_PREC-DEGC-PT30M-PT30M,RAW,,
 COSMOS-CAMBO-TA_STD_30MIN_RAW,Air temperature - standard deviation,CAMBO,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,TA_STD,time,TEMP_AIR-STDDEV_PREC-DEGC-PT30M-PT30M,RAW,,1
-COSMOS-CAMBO-Q_30MIN_RAW,Absolute humidity,CAMBO,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,
+COSMOS-CAMBO-Q_30MIN_RAW,Absolute humidity,CAMBO,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q,time,Q-MEAN_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-CAMBO-Q_STD_30MIN_RAW,Absolute humidity - standard deviation,CAMBO,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,Q_STD,time,Q-STDDEV_PREC-GM-3-PT30M-PT30M,RAW,,1
 COSMOS-CAMBO-SWIN_30MIN_RAW,Incoming shortwave radiation,CAMBO,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN,time,SWIN-MEAN_PREC-WM-2-PT30M-PT30M,RAW,,
 COSMOS-CAMBO-SWIN_STD_30MIN_RAW,Incoming shortwave radiation - standard deviation,CAMBO,ukceh-dri-staging-ingested,LIVE_SOILMET_30MIN,SWIN_STD,time,SWIN-STDDEV_PREC-WM-2-PT30M-PT30M,RAW,,1
