@@ -1,0 +1,68 @@
+[
+    {
+        "id": "auch_correction_flag_scheme",
+        "label": "Auchencorth Moss Correction Flag Scheme",
+        "flag_type": "correction_flags",
+        "scheme": [
+            {
+                "name": "clip",
+                "description": "Clip values above or below threshold to the threshold.",
+                "value": 1
+            }
+        ]
+    },
+    {
+        "id": "auch_quality_control_flag_scheme",
+        "label": "Auchencorth Moss Quality Control Flag Scheme",
+        "flag_type": "quality_control_flags",
+        "scheme": [
+            {
+                "name": "range",
+                "description": "Data fell outside of legitimate min and max.",
+                "value": 1
+            },
+            {
+                "name": "battery_v",
+                "description": "The battery voltage was too low to power the sensor properly.",
+                "value": 2
+            },
+            {
+                "name": "samples",
+                "description": "Too few samples were taken by the logger from the sensor within the measuring period.",
+                "value": 4
+            },
+            {
+                "name": "error_code",
+                "description": "The data value is an error code.",
+                "value": 8
+            },
+            {
+                "name": "spike",
+                "description": "Spike in the data detected.",
+                "value": 16
+            },
+            {
+                "name": "flatline",
+                "description": "Flat line in the data detected.",
+                "value": 32
+            },
+            {
+                "name": "comparison",
+                "description": "Data compared to a given value.",
+                "value": 64
+            }
+        ]
+    },
+    {
+        "id": "auch_infill_flag_scheme",
+        "label": "Auchencorth Moss Infill Flag Scheme",
+        "flag_type": "infill_flags",
+        "scheme": [
+            {
+                "name": "fill_night_time",
+                "description": "Night-time zero: Infill with zero during the night. Values measured during the day are unaffected. Night time is calculated using the position of measurement and the sun position.",
+                "value": 1
+            }
+        ]
+    }
+]
