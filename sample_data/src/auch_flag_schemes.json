@@ -8,11 +8,6 @@
                 "name": "clip",
                 "description": "Clip values above or below threshold to the threshold.",
                 "value": 1
-            },
-            {
-                "name": "night_time_zero",
-                "description": "Night-time zero: Zero during the night. Values measured during the day are unaffected. Night time is calculated using the position of measurement and the sun position.",
-                "value": 2
             }
         ]
     },
@@ -50,6 +45,11 @@
                 "name": "flatline",
                 "description": "Flat line in the data detected.",
                 "value": 32
+            },
+            {
+                "name": "comparison",
+                "description": "Data compared to a given value.",
+                "value": 64
             }
         ]
     },
@@ -59,19 +59,9 @@
         "flag_type": "infill_flags",
         "scheme": [
             {
-                "name": "GAM",
-                "description": "GAM: Values are predicted from a GAM fitted to the non-missing data, using the local trend in time plus terms for the diurnal and seasonal cycles. The effect is similar to LOESS filtering but with the addition of the diurnal and seasonal trends, useful when multiple days are missing. Generally this is the best option for most variables.",
+                "name": "fill_night_time",
+                "description": "Night-time zero: Infill with zero during the night. Values measured during the day are unaffected. Night time is calculated using the position of measurement and the sun position.",
                 "value": 1
-            },
-            {
-                "name": "regression_covar",
-                "description": "Regression with covariate: Fits a model between the variable in question and another variable.",
-                "value": 2
-            },
-            {
-                "name": "regression_era5",
-                "description": "Regression with ERA5 covariate: values are predicted from a linear regression model fitted to using some other covariate selected from the ERA5 data set. ERA5 is a reanalysis data set based on weather forecasting models nudged with observations, run retrospectively so gives a consistent back-casting of weather variables. Generally this is the best option for variables when a local trend in time is not predictable e.g. rainfall",
-                "value": 4
             }
         ]
     }
