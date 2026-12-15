@@ -36,6 +36,13 @@ resources:
       "@id": "<http://fdri.ceh.ac.uk/ref/common/measure/{ID|slug}>"
       "<schema:maxValue>": "{MAX_VALUE}^^<xsd:decimal>"
 
+  - name: DisplayPrecision
+    requires:
+      DISPLAY_PRECISION:
+    properties:
+      "@id": "<http://fdri.ceh.ac.uk/ref/common/measure/{ID|slug}>"
+      "<fdri:displayPrecision>": "{DISPLAY_PRECISION}^^<xsd:integer>"
+
   - name: MeasureParent
     requires:
       PARENT_ID:
