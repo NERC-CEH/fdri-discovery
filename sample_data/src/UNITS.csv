@@ -4,6 +4,7 @@ CM,cm
 CTS,Counts
 CTS_MIN-1,Counts min-1
 CTS-S-1,Counts s-1
+DBZ,dBZ
 DeciB,Decibel
 DEG,Degrees
 DEGC,Deg Celsius
@@ -23,6 +24,7 @@ M3S-1,m3 s-1
 M3-PER-M3,m3/m3
 MilliA,mA
 MilliA-HR,mAh
+M-3_MM-1,m-3 mm-1
 MJD,MJday-1
 MJM-2-D,MJ m-2 day-1
 MM,mm
