@@ -5,7 +5,7 @@ globals:
 imports:
     - namespaces.yaml
     - concept_schemes.yaml
-    - extensions.py
+    - mapper_extensions.py
 
 resources:
   - name: Platform
