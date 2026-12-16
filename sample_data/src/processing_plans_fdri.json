@@ -5512,43 +5512,43 @@
       ]
     },
     {
-      "id": "fdri-se-cfron-01-rs-ndvi_swin_15min-plan",
-      "output": "fdri-se-cfron-01-rs-ndvi_swin_15min_processed",
-      "input": "fdri-se-cfron-01-rs-ndvi_swin_15min_raw",
+      "id": "fdri-se-cfron-01-rs-ndvi_irr_red_15min-plan",
+      "output": "fdri-se-cfron-01-rs-ndvi_irr_red_15min_processed",
+      "input": "fdri-se-cfron-01-rs-ndvi_irr_red_15min_raw",
       "steps": [
-        "fdri-se-cfron-01-rs-ndvi_swin_15min-load_raw",
-        "fdri-se-cfron-01-rs-ndvi_swin_15min-battery_v",
-        "fdri-se-cfron-01-rs-ndvi_swin_15min-range"
+        "fdri-se-cfron-01-rs-ndvi_irr_red_15min-load_raw",
+        "fdri-se-cfron-01-rs-ndvi_irr_red_15min-battery_v",
+        "fdri-se-cfron-01-rs-ndvi_irr_red_15min-range"
       ]
     },
     {
-      "id": "fdri-se-cfron-01-rs-ndvi_lwin_15min-plan",
-      "output": "fdri-se-cfron-01-rs-ndvi_lwin_15min_processed",
-      "input": "fdri-se-cfron-01-rs-ndvi_lwin_15min_raw",
+      "id": "fdri-se-cfron-01-rs-ndvi_irr_nir_15min-plan",
+      "output": "fdri-se-cfron-01-rs-ndvi_irr_nir_15min_processed",
+      "input": "fdri-se-cfron-01-rs-ndvi_irr_nir_15min_raw",
       "steps": [
-        "fdri-se-cfron-01-rs-ndvi_lwin_15min-load_raw",
-        "fdri-se-cfron-01-rs-ndvi_lwin_15min-battery_v",
-        "fdri-se-cfron-01-rs-ndvi_lwin_15min-range"
+        "fdri-se-cfron-01-rs-ndvi_irr_nir_15min-load_raw",
+        "fdri-se-cfron-01-rs-ndvi_irr_nir_15min-battery_v",
+        "fdri-se-cfron-01-rs-ndvi_irr_nir_15min-range"
       ]
     },
     {
-      "id": "fdri-se-cfron-01-rs-ndvi_swout_15min-plan",
-      "output": "fdri-se-cfron-01-rs-ndvi_swout_15min_processed",
-      "input": "fdri-se-cfron-01-rs-ndvi_swout_15min_raw",
+      "id": "fdri-se-cfron-01-rs-ndvi_rad_red_15min-plan",
+      "output": "fdri-se-cfron-01-rs-ndvi_rad_red_15min_processed",
+      "input": "fdri-se-cfron-01-rs-ndvi_rad_red_15min_raw",
       "steps": [
-        "fdri-se-cfron-01-rs-ndvi_swout_15min-load_raw",
-        "fdri-se-cfron-01-rs-ndvi_swout_15min-battery_v",
-        "fdri-se-cfron-01-rs-ndvi_swout_15min-range"
+        "fdri-se-cfron-01-rs-ndvi_rad_red_15min-load_raw",
+        "fdri-se-cfron-01-rs-ndvi_rad_red_15min-battery_v",
+        "fdri-se-cfron-01-rs-ndvi_rad_red_15min-range"
       ]
     },
     {
-      "id": "fdri-se-cfron-01-rs-ndvi_lwout_15min-plan",
-      "output": "fdri-se-cfron-01-rs-ndvi_lwout_15min_processed",
-      "input": "fdri-se-cfron-01-rs-ndvi_lwout_15min_raw",
+      "id": "fdri-se-cfron-01-rs-ndvi_rad_nir_15min-plan",
+      "output": "fdri-se-cfron-01-rs-ndvi_rad_nir_15min_processed",
+      "input": "fdri-se-cfron-01-rs-ndvi_rad_nir_15min_raw",
       "steps": [
-        "fdri-se-cfron-01-rs-ndvi_lwout_15min-load_raw",
-        "fdri-se-cfron-01-rs-ndvi_lwout_15min-battery_v",
-        "fdri-se-cfron-01-rs-ndvi_lwout_15min-range"
+        "fdri-se-cfron-01-rs-ndvi_rad_nir_15min-load_raw",
+        "fdri-se-cfron-01-rs-ndvi_rad_nir_15min-battery_v",
+        "fdri-se-cfron-01-rs-ndvi_rad_nir_15min-range"
       ]
     },
     {
