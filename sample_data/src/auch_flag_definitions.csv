@@ -1,0 +1,5 @@
+FLAG_DEF,FLAG_TYPE,FLAG_SCHEME
+FULL_FLAG_DEF,CORE_FLAG,core_flag_scheme
+FULL_FLAG_DEF,CORRS_FLAG,auch_correction_flag_scheme
+FULL_FLAG_DEF,QC_FLAG,auch_quality_control_flag_scheme
+FULL_FLAG_DEF,INFILL_FLAG,auch_infill_flag_scheme

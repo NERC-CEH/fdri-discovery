@@ -5,7 +5,7 @@ globals:
 imports:
     - namespaces.yaml
     - concept_schemes.yaml
-    - extensions.py
+    - mapper_extensions.py
 
 one_offs:
   - name: Network
@@ -14,6 +14,7 @@ one_offs:
       "@type": "<fdri:EnvironmentalMonitoringNetwork>"
       "<rdfs:label>": "NMDB@en"
       "<foaf:homepage>": "https://www.nmdb.eu/station/^^<xsd:anyURI>"
+      "<fdri:isPrivate>": "true^^<xsd:boolean>"
 
   - name: Programme
     properties:

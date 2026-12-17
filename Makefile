@@ -20,8 +20,8 @@ RAW_SOURCE_BUCKET := $(shell awk '$$1==ENVIRON["GITHUB_REF_NAME"] {print $$4}' b
 RAW_SOURCE_BUCKET := $(or ${RAW_SOURCE_BUCKET},fdri-dummy-ingested)
 PROCESSED_SOURCE_BUCKET := $(shell awk '$$1==ENVIRON["GITHUB_REF_NAME"] {print $$5}' branch.map)
 PROCESSED_SOURCE_BUCKET := $(or ${PROCESSED_SOURCE_BUCKET},fdri-dummy-processed)
-MAPPER = mapper -g RAW_SOURCE_BUCKET=${RAW_SOURCE_BUCKET} -g PROCESSED_SOURCE_BUCKET=${PROCESSED_SOURCE_BUCKET}
-GRIDMAP = gridded-mapper
+MAPPER = uv run mapper -g RAW_SOURCE_BUCKET=${RAW_SOURCE_BUCKET} -g PROCESSED_SOURCE_BUCKET=${PROCESSED_SOURCE_BUCKET}
+GRIDMAP = uv run gridded-mapper
 ACTIVITY_ID := $(shell uuidgen)
 
 RECORDS = \
@@ -40,6 +40,7 @@ RECORDS = \
 
 SAMPLES += $(TTL_BASE)/AGGREGATION.ttl
 SAMPLES += $(TTL_BASE)/ANNOTATION_PROPERTIES.ttl
+SAMPLES += $(TTL_BASE)/AUCH_FLAG_SCHEMES.ttl
 SAMPLES += $(TTL_BASE)/CONFIGURATION_PROPERTIES.ttl
 SAMPLES += $(TTL_BASE)/CONFIGURATION_TYPES.ttl
 SAMPLES += $(TTL_BASE)/COSMOS_FLAG_SCHEMES.ttl
@@ -279,6 +280,12 @@ build/CORE_FLAG_SCHEME_LINES.json: $(SRC)/CORE_flag_scheme.json | build
 
 $(TTL_BASE)/CORE_FLAG_SCHEME.ttl: $(TPL)/namespaces.yaml $(TPL)/flag_scheme.yaml build/CORE_FLAG_SCHEME_LINES.json | build/data
 	$(MAPPER) $(TPL)/flag_scheme.yaml build/CORE_FLAG_SCHEME_LINES.json $@
+
+build/AUCH_FLAG_SCHEMES_LINES.json: $(SRC)/auch_flag_schemes.json $(SQL)/array_to_lines.jq | build
+	$(RUN) /bin/bash -c "jq -c -f $(SQL)/array_to_lines.jq < $(SRC)/auch_flag_schemes.json > $@"
+
+$(TTL_BASE)/AUCH_FLAG_SCHEMES.ttl: $(TPL)/namespaces.yaml $(TPL)/flag_scheme.yaml build/AUCH_FLAG_SCHEMES_LINES.json | build/data
+	$(MAPPER) $(TPL)/flag_scheme.yaml build/AUCH_FLAG_SCHEMES_LINES.json $@
 
 build/COSMOS_FLAG_SCHEMES_LINES.json: $(SRC)/COSMOS_flag_schemes.json $(SQL)/array_to_lines.jq | build
 	$(RUN) /bin/bash -c "jq -c -f $(SQL)/array_to_lines.jq < $(SRC)/COSMOS_flag_schemes.json > $@"

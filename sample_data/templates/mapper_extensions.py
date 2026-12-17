@@ -1,5 +1,6 @@
-from rdf_mapper.lib.template_state import TemplateState
 from rdf_mapper.lib.function import XSD, Literal, register
+from rdf_mapper.lib.template_state import TemplateState
+
 
 def append_fragment(text: str, state: TemplateState, fragment: str, fragment_sep: str = '.'):
     if text is not None:
