@@ -4,7 +4,7 @@ globals:
 
 imports:
   - namespaces.yaml
-  - extensions.py
+  - mapper_extensions.py
 
 resources:
 
